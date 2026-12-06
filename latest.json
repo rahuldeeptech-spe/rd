@@ -2,19 +2,6 @@
   "alerts": [
     {
       "alert": true,
-      "date": "2026-12-04",
-      "id": "CVE-2026-144962",
-      "score": 8.6,
-      "severity": "HIGH",
-      "source": "nvd",
-      "title": "Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by placing them after a token containing '#;'. Attackers can submit crafted content through the config API, site and stream saves, or MCP tools to load njs or perl modules and gain code execution in the nginx worker.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144962",
-      "watch": [
-        "nginx"
-      ]
-    },
-    {
-      "alert": true,
       "date": "",
       "id": "go 1.26",
       "source": "rules",
@@ -125,775 +112,165 @@
     }
   ],
   "complete": true,
-  "generated_at": "2026-12-05T14:25:06Z",
+  "generated_at": "2026-12-06T14:27:10Z",
   "items": {
-    "ghsa": [
-      {
-        "alert": false,
-        "cve": "CVE-2026-68548",
-        "date": "2026-12-04",
-        "id": "GHSA-vm84-8c4p-64hx",
-        "packages": [
-          "go:github.com/xyproto/algernon (fixed 1.17.10)"
-        ],
-        "severity": "CRITICAL",
-        "source": "ghsa",
-        "title": "Algernon: Authorization bypass on case-insensitive filesystems",
-        "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145238",
-        "date": "2026-12-04",
-        "id": "GHSA-635j-qv98-9275",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261106204328-1c37c1e13cf2)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
-        "url": "https://github.com/advisories/GHSA-635j-qv98-9275",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144420",
-        "date": "2026-12-04",
-        "id": "GHSA-7p2q-4xvg-vxc6",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261019151659-6b4910717df4)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: istiod crash (DoS) when a ServiceEntry claims an IP-addressed waypoint's address",
-        "url": "https://github.com/advisories/GHSA-7p2q-4xvg-vxc6",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145370",
-        "date": "2026-12-04",
-        "id": "GHSA-7vw6-2xxx-fch6",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261202224451-323fcd3afbb9)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
-        "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-140229",
-        "date": "2026-12-05",
-        "id": "GHSA-9239-v992-p74f",
-        "packages": [
-          "npm:tar (fixed 8.0.0)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-        "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144408",
-        "date": "2026-12-04",
-        "id": "GHSA-9qc3-h48f-7h96",
-        "packages": [
-          "npm:vue-i18n",
-          "npm:vue-i18n",
-          "npm:vue-i18n (fixed 11.4.19)",
-          "npm:vue-i18n (fixed 12.0.0-alpha.10)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
-        "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144306",
-        "date": "2026-12-04",
-        "id": "GHSA-c8pq-854x-25q2",
-        "packages": [
-          "npm:engine.io (fixed 6.6.13)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Socket.IO: Engine.IO DoS via memory exhaustion",
-        "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145240",
-        "date": "2026-12-04",
-        "id": "GHSA-cxwg-46mx-q8hf",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261107053927-dd6f272a9f0d)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
-        "url": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-141547",
-        "date": "2026-12-04",
-        "id": "GHSA-fv38-chg5-6pg2",
-        "packages": [
-          "pip:pdm (fixed 2.29.8)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
-        "url": "https://github.com/advisories/GHSA-fv38-chg5-6pg2",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145371",
-        "date": "2026-12-04",
-        "id": "GHSA-g435-phf9-7g5m",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261203004151-e22a6713da06)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
-        "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145366",
-        "date": "2026-12-04",
-        "id": "GHSA-jjv7-h974-mjch",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261202212950-4c5fb90c6cb8)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-        "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144409",
-        "date": "2026-12-04",
-        "id": "GHSA-mp7h-j8pr-w35w",
-        "packages": [
-          "npm:vue-i18n",
-          "npm:vue-i18n (fixed 11.4.14)",
-          "npm:vue-i18n (fixed 12.0.0-alpha.5)",
-          "npm:petite-vue-i18n (fixed 11.4.14)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
-        "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144303",
-        "date": "2026-12-04",
-        "id": "GHSA-mxfr-rg9v-vp3c",
-        "packages": [
-          "npm:websocket-driver (fixed 0.8.3)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
-        "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144302",
-        "date": "2026-12-04",
-        "id": "GHSA-pgmr-8h6h-x8vv",
-        "packages": [
-          "npm:websocket-driver (fixed 0.8.3)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
-        "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145368",
-        "date": "2026-12-04",
-        "id": "GHSA-r567-vfff-9c27",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261203004201-f36614deb086)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
-        "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145364",
-        "date": "2026-12-04",
-        "id": "GHSA-rr2c-p22p-6r9r",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261106211527-30de921835cb)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
-        "url": "https://github.com/advisories/GHSA-rr2c-p22p-6r9r",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-145372",
-        "date": "2026-12-04",
-        "id": "GHSA-vwc3-94w5-r373",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261203004201-f36614deb086)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
-        "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-137197",
-        "date": "2026-12-04",
-        "id": "GHSA-w3gc-668g-rf8f",
-        "packages": [
-          "npm:cross-spawn (fixed 7.1.1)",
-          "npm:cross-spawn (fixed 6.0.8)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-        "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-144419",
-        "date": "2026-12-04",
-        "id": "GHSA-w44g-8m76-8gc5",
-        "packages": [
-          "go:istio.io/istio (fixed 0.0.0-20261020195841-fd5cd63c869d)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
-        "url": "https://github.com/advisories/GHSA-w44g-8m76-8gc5",
-        "watch": []
-      }
-    ],
+    "ghsa": [],
     "go": [],
-    "kev": [
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "detail": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-        "due": "2026-12-07",
-        "id": "CVE-2026-139934",
-        "ransomware": false,
-        "source": "kev",
-        "title": "Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "detail": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-        "due": "2026-12-07",
-        "id": "CVE-2026-80325",
-        "ransomware": false,
-        "source": "kev",
-        "title": "Ping Identity PingIDM - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "detail": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-        "due": "2026-12-07",
-        "id": "CVE-2026-80326",
-        "ransomware": false,
-        "source": "kev",
-        "title": "Ping Identity PingIDM - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-        "watch": []
-      }
-    ],
+    "kev": [],
     "node": [],
     "nvd": [
       {
-        "alert": true,
-        "date": "2026-12-04",
-        "id": "CVE-2026-144962",
-        "score": 8.6,
-        "severity": "HIGH",
-        "source": "nvd",
-        "title": "Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by placing them after a token containing '#;'. Attackers can submit crafted content through the config API, site and stream saves, or MCP tools to load njs or perl modules and gain code execution in the nginx worker.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144962",
-        "watch": [
-          "nginx"
-        ]
-      },
-      {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-45262",
-        "score": 9.9,
+        "date": "2026-12-06",
+        "id": "CVE-2026-145650",
+        "score": 10.0,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping. The two API filter builders (APIModel::getWhereValues and ApiAttachedFiles::getWhereValues) feed the raw request key ($_GET['filter'][$key]) straight into new DataBaseWhere($key, $value, '=', ...). When the model's all() reaches Where::multiSqlLegacy -> Where::sql() -> Where::sqlColumn($key), the parenthesis branch returns the attacker-controlled string unmodified. The string is concatenated into WHERE <attacker> = '<value>', which an attacker can pivot to WHERE (0)UNION SELECT ... FROM users WHERE(nick='admin')-- = 'value', leaking arbitrary columns from any table. This issue has been patched in version 2026.2.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45262",
+        "title": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-77526",
-        "score": 9.9,
+        "date": "2026-12-06",
+        "id": "CVE-2026-145672",
+        "score": 10.0,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() \u2014 the unsanitized client-supplied filename \u2014 as $destinyName, so an authenticated user submitting a filename containing ../ segments can write the uploaded content to any directory writable by the web-server user, escaping the intended MyFiles/ location. Because the shipped htaccess-sample (the documented production Apache configuration) excludes Dinamic/Assets/ and node_modules/ from the index.php rewrite, files written into those directories are served directly by Apache. Combined with .htaccess not being in BLOCKED_EXTENSIONS, the primitive escalates from arbitrary file write to remote code execution. This issue has been patched in version 2026.3.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526",
+        "title": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-05",
-        "id": "CVE-2026-136071",
+        "id": "CVE-2026-141056",
         "score": 9.8,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Incorrect Privilege Assignment vulnerability in Tim's Solutions Tim\u2019s Nextcloud SSO OAuth2 tims-nextcloud-sso-oauth2 allows Privilege Escalation.This issue affects Tim\u2019s Nextcloud SSO OAuth2: from n/a before 2.1.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136071",
+        "title": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141056",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-05",
-        "id": "CVE-2026-138520",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows PHP Local File Inclusion.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.23.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138520",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-138540",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Deserialization of Untrusted Data vulnerability in Gravity Wiz GP Populate Anything gp-populate-anything allows Object Injection.This issue affects GP Populate Anything: from 2.1.40 through 2.1.83.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138540",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-140992",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Deserialization of Untrusted Data vulnerability in ThemeREX Flexify flexify allows Object Injection.This issue affects Flexify: from n/a before 1.0.8.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140992",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-141047",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141047",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-141050",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Tangible Inc. Loops & Logic tangible-loops-and-logic allows PHP Local File Inclusion.This issue affects Loops & Logic: from n/a before 4.3.4.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141050",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-142640",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "The FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute \u2014 which strips HTML tags but preserves bare WordPress function names \u2014 before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-142685",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check \u2014 a validation step that is present in the widget's own `update()` method in `class-ew-tags.php` but was omitted from the shortcode handler. WordPress core's `wp_generate_tag_cloud()` then executes `call_user_func($args['topic_count_scale_callback'], $tag->count)`, invoking any named PHP function with a taxonomy term's post count as the first integer argument. This makes it possible for unauthenticated attackers to supply `topic_count_scale_callback=wp_set_auth_cookie` and arrange for a taxonomy term whose count matches a target user's ID \u2014 such as user ID 1 for the default administrator \u2014 causing WordPress to mint and set valid authentication cookies for that account, granting the attacker full administrative access. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-115523",
+        "id": "CVE-2026-144937",
         "score": 9.4,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper authorization in the legacy push-publishing endpoint and environment management actions, combined with missing file name validation in the push-publish bundle receiver, in dotCMS versions from at least 4.1.0 up to 26.10.13-01 (25.07.10 LTS before v22) allows an authenticated back-end user with only publishing-queue or maintenance tool access, without administrator rights, to register a push-publishing endpoint with an authentication key of their choosing and use it to write files outside the bundle directory on the receiving server. This leads to remote code execution as the dotCMS service account. Fixed in 26.10.19-01 and later, and in 25.07.10 LTS v22. Creating or changing push-publishing endpoints and environments now requires an administrator or access to the Configuration tool, and the bundle receiver accepts only a plain bundle file name inside the bundles directory.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115523",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-126099",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "The Velocity template sandbox (SecureIntrospectorImpl) in dotCMS through 26.11.03-01, and in the 25.07 LTS line, did not stop templates from reaching servlet container internals through the request and session objects. A back-end user who can edit templates, containers or widgets, without the CMS Administrator or Scripting Developer role, could use a container object to create an embedded script interpreter and run arbitrary Java code and operating system commands on the server. The original chain is blocked from 26.10.19-01; the remaining routes to the container objects are closed in 26.11.06-03 and later, where templates can no longer unwrap the request, response or session or call methods on servlet container, script interpreter, CDI, EL or JSP types.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126099",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-129109",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Calico installations managed by the Tigera Operator install a FlexVolume driver (nodeagent~uds/uds) on every Linux node by default, and the kubelet runs this driver as root on the host whenever a pod mounts a volume that uses it. The driver read the pod UID, pod name, namespace and service account from the volume options supplied with the mount request, and used the pod UID as a component of host filesystem paths without validating it. Kubernetes reserves those option keys for the kubelet, but the driver matched option keys by case-folding, so a pod creator could supply the values through an alternate spelling of a reserved key that the Kubernetes API server does not recognize as reserved. A user who can create pods in a namespace that does not enforce the Pod Security Standards restricted profile could therefore set a pod UID containing path traversal sequences and cause the driver to bind-mount a host directory of their choice, including the node's root filesystem, read-write into their pod. This allows escape from the container to root on the node. If the pod is scheduled on a control-plane node, the attacker can also read the cluster administrator credentials and the cluster CA private key, leading to full cluster compromise. The same weakness lets the pod cause a root-owned file to be written outside the driver's own directories, and choose the pod name, namespace and service account that the driver records as the workload's identity.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129109",
+        "title": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-05",
-        "id": "CVE-2026-141060",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Improper Control of Generation of Code ('Code Injection') vulnerability in OnTheGoSystems WooCommerce Multilingual & Multicurrency woocommerce-multilingual allows Code Injection.This issue affects WooCommerce Multilingual & Multicurrency: from n/a before 5.9.2.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141060",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145025",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host. An unauthenticated attacker who knows a user's email address can request a reset via /api/v1/auth/forgot-password, and when the victim clicks the genuine emailed link the reset token is sent to the attacker, enabling account takeover including super-admins.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145039",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset picker's renderAssetList, which inserts unescaped asset filenames via innerHTML. Attackers can supply a .sy.zip import with a malicious filename that runs script when the victim opens the asset picker, reaching Node APIs for code execution.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145039",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-64883",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Path traversal in the WebDAV interface (DotWebdavHelper and the WebDAV temporary-file COPY and MOVE handling) in dotCMS versions before 26.10.19-01 (25.07.10 LTS before v21) allows any authenticated user, including a front-end-only account, to read and write files outside the WebDAV temporary directory with the privileges of the dotCMS service account. This exposes sensitive files such as signing keys and allows remote code execution, because plugins written to the OSGi upload folder are installed automatically. Fixed in 26.10.19-01 and later, and in 25.07.10 LTS v21. WebDAV temporary storage now uses its own directory, every temporary path is confined to it, and names used to create, copy or move temporary files must be a single path segment.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64883",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-64884",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "An incomplete restricted-class check in the Velocity template sandbox (SecureIntrospectorImpl) in dotCMS versions before 26.09.23-01 (25.07.10 LTS before v21) allows an authenticated back-end user who can run Velocity scripts, without administrator rights, to call methods on file-system, I/O stream and network-resource objects. The user can read and write any file the dotCMS service account can access, including signing keys and stored secrets, and execute operating-system commands on the server. This issue is distinct from SI-74. Fixed in 26.09.23-01 and later, and in 25.07.10 LTS v21. The sandbox now denies method calls on the file, path, stream, channel, file-system, URL and URI type families, including their subclasses and platform implementations.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64884",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-118323",
+        "id": "CVE-2026-144988",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper neutralization of special elements used in an OS command in language-management endpoint in ZKTeco BioTime Pro versions before 2.0.2 allows remote unauthenticated attackers to execute arbitrary code via OS command injection",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118323",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-118325",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hard-coded cryptographic key and initialization vector in password reset token validation in ZKTeco BioTime Pro versions before 2.0.2 allows attackers to obtain BioTime Pro administrative access via reading sensitive constants within an executable followed by authentication bypass",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118325",
+        "title": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-05",
-        "id": "CVE-2026-136037",
+        "id": "CVE-2026-144990",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Evgeny Viner EvoLve evolve allows Blind SQL Injection.This issue affects EvoLve: from n/a through 4.3.8.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136037",
+        "title": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-05",
-        "id": "CVE-2026-138480",
+        "id": "CVE-2026-144994",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Booknetic Booknetic booknetic allows SQL Injection.This issue affects Booknetic: from n/a before 6.2.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138480",
+        "title": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-138545",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145620",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in CRM Perks Contact Form Entries contact-form-entries allows Blind SQL Injection.This issue affects Contact Form Entries: from n/a through 1.5.7.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138545",
+        "title": "Snipe-IT before 8.8.0 contains a stored cross-site scripting vulnerability because uploaded-file notes are HTML-encoded once but parsed twice, via the gallery lightbox anchor's data-footer attribute and the ekko-lightbox modal footer. Authenticated users with a {resource}.files permission can store a crafted note that executes JavaScript in an administrator's session when the file is opened in the gallery lightbox.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145620",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-144884",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145627",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
+        "title": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the Custom CSS sanitizer by using CSS-escaped at-keywords. Attackers can save escaped @import rules in branding settings to load external stylesheets in other users' browsers and exfiltrate CSRF tokens via attribute selectors.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145627",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145040",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145653",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.recoverPass password reset tokens to take over any account with a publicly listed video, including administrators.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
+        "title": "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator. An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run MCP tool calls as the victim at the upstream service.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145051",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145654",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
+        "title": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145055",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145659",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accept requests without a token, file and fetch helpers lack confinement and private-address checks, and project config files are trusted. Remote attackers can invoke agent tools on exposed servers, access files outside the working folder, or fetch internal addresses, and malicious project config files can start MCP servers or load tool code.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+        "title": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach unapproved addresses.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-47677",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.3, there is an authentication bypass in FacturaScripts. /login?action=two-factor-validation accepts brute-forceable TOTP without password or CSRF protection. This issue has been patched in version 2026.3.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47677",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-77432",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "activity_notification provides integrated user activity notifications for Ruby on Rails. Prior to version 2.7.0, the notifications_api_controller.rb bulk endpoints (open_all and destroy_all) pass unfiltered request parameters to filtered_by_options, which passes a custom_filter value directly to ActiveRecord's where() as a raw SQL string. An unauthenticated attacker can inject arbitrary SQL conditions, enabling mass data modification, mass data deletion, and information disclosure via boolean-based exfiltration. This issue has been patched in version 2.7.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77432",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-115977",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145606",
         "score": 9.2,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper verification of SAML responses in the bundled dotSAML plugin in dotCMS versions prior to 26.10.22-01, and 25.07.10 LTS prior to v24, allows an unauthenticated remote attacker to sign in as any user, including an administrator, on sites where SAML authentication is configured. The SAML app's default Validation Type was \"None\", which skipped signature verification of the SAML response and assertion, and the service provider did not enforce the audience, validity window, destination, subject confirmation (recipient and InResponseTo) and one-time-use checks required by the SAML 2.0 Web Browser SSO profile. SAML is not enabled by default. Fixed in 26.10.22-01 and later, and in 25.07.10 LTS v24. Signed responses are now required by default (a stored \"None\" is treated as Response and Assertion and the option is removed), and every response is checked for issuer, audience, destination, recipient, InResponseTo, validity window and replay, with an allow-list of signature algorithms.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115977",
+        "title": "Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot mounts or activates plaintext, unverified swap, home, srv, var, and var/tmp partitions found on the root disk. A malicious host can append such partitions to inject filesystem content into the guest, or add swap and induce memory pressure to read guest memory, including workload secrets.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145606",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-115991",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Exposure of sensitive information in the content lock-check endpoints (PUT /api/content/canLock and GET /api/v1/content/_canlock) in dotCMS versions before 26.10.23-02, and 25.07.10 LTS before v23, allows anyone who can read a piece of content, including anonymous visitors under the default configuration, to obtain the full account record of the user who holds the lock on that content, including the email address, password hash and pending password reset data. When a privileged user such as an administrator has publicly readable content locked, an unauthenticated attacker can take over that account. A related flaw in the forgot-password endpoint (POST /api/v1/forgotpassword) disclosed user email addresses and confirmed which user IDs exist when login by user ID is enabled. Fixed in 26.10.23-02 and later: the lock-check endpoints return only the lock owner's display name, and only to back-end users, and the forgot-password endpoint gives the same response to every valid request.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115991",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-126106",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "An authentication bypass in the native password check (LoginFactory.passwordMatch) in dotCMS versions before 26.11.09-01 allowed a login to succeed when the supplied password equalled the account's stored password value, for any account whose stored value was not in the current secure hash format. Accounts created through SAML single sign-on, and LDAP or CAS directory accounts on some configurations, were stored with such values. An unauthenticated attacker who knew a directory account's login name, or who obtained the stored password value of a SAML-provisioned account, could sign in as that user through the native login, the REST authentication API and other password-checking paths, including as an administrator when the account held administrative roles. Default installations that use only local accounts with hashed passwords had no affected accounts.\n\nFixed in 26.11.09-01 and later. Passwords are now compared only through the hash verifier, reserved placeholder values are rejected, and SAML, LDAP and CAS accounts are given a secure hash of a random secret.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126106",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145153",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query operators in pgvector, MariaDB, Milvus, MongoDB Atlas, or Chroma stores to read other tenants' documents or delete rows via removeAll.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145359",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-05",
-        "id": "CVE-2026-136049",
+        "date": "2026-12-06",
+        "id": "CVE-2026-145755",
         "score": 9.1,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Weak Authentication vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows Authentication Abuse.This issue affects Mobile App for WooCommerce: from n/a before 0.5.2.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136049",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-144956",
-        "score": 9.1,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hoverfly before 1.12.17 contains an improper certificate validation vulnerability in GetHttpClient in core/http.go that disables upstream TLS verification when -client-authentication-ca-cert is unset. Network attackers intercepting traffic can impersonate upstream hosts with arbitrary certificates to read client-certificate-authenticated requests and return forged responses recorded into simulations.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144956",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145360",
-        "score": 9.1,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145360",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-11705",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured to run as TerminAttrRW, system data may be modified via a crafted set of packets.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11705",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-126111",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Missing secure processing in the XSLT transformer of the Velocity $xslttool view tool in dotCMS allows a back-end user who can author Velocity code that is allowed to call the tool (the Scripting Developer role, with scripting enabled through ENABLE_SCRIPTING) to call Java methods from an XSLT stylesheet and so execute arbitrary code on the server as the dotCMS service user. Whether the code runs depends on the Java runtime's default for XSLT extension functions: it is exploitable with a default configuration on releases that run on Java 21 or earlier, which includes every 25.07.10 LTS release and mainline releases through 26.06.02-01. Mainline releases 26.06.04-01 through 26.10.29-01 run on Java 25, which blocks extension functions by default, and are exploitable only when the JVM is started with extension functions enabled. Fixed in 26.11.02-01 and later: the tool's XSLT transformer now always enables secure processing, which disables extension functions regardless of the Java version.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126111",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-04",
-        "id": "CVE-2026-145038",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerability because the unused asset cleanup dialog for encrypted notebooks does not treat imported asset names as plain text. Attackers can supply a notebook archive with crafted asset names that execute script in the SiYuan interface when a victim imports it and opens the cleanup dialog, putting desktop files at risk.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145038",
+        "title": "The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before 3.6.1 on Windows), combines message processing and security features in a way that lets an unauthenticated remote attacker submit forged SAML assertions to the SAML 2 Enhanced Client/Proxy (ECP) endpoint, which is enabled by default. The forged messages can appear to come from any trusted Identity Provider and contain any attacker-chosen data, letting the attacker create a session and bypass access controls on protected resources. A similar flaw in the SOAP endpoint(s) allows forged messages such as logout requests.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145755",
         "watch": []
       }
     ],
@@ -901,21 +278,21 @@
   },
   "sources": [
     {
-      "count": 3,
+      "count": 0,
       "label": "CISA Known Exploited Vulnerabilities",
       "name": "kev",
       "note": "catalog 2026.12.04",
       "ok": true
     },
     {
-      "count": 41,
+      "count": 14,
       "label": "NVD (new CVEs)",
       "name": "nvd",
-      "note": "948 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 45 more only mention one (apps, plugins, libraries) and are not listed",
+      "note": "178 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 17 more only mention one (apps, plugins, libraries) and are not listed",
       "ok": true
     },
     {
-      "count": 19,
+      "count": 0,
       "label": "GitHub Advisory Database",
       "name": "ghsa",
       "note": "critical in all ecosystems; high only for composer, go, npm, pip",
