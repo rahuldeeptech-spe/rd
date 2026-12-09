@@ -1,14 +1,18 @@
-# Security report 2026-12-08
+# Security report 2026-12-09
 
-Generated 2026-12-08 16:46 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
+Generated 2026-12-09 18:59 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
 
-## Needs attention (10)
+## Needs attention (14)
 
-- **go 1.26** - REVIEW: upstream go 1.26 is 1.26.11, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules. - **watching: go**
-- **go 1.27** - REVIEW: upstream go 1.27 is 1.27.4, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules. - **watching: go**
-- **node 22** - REVIEW: upstream node 22 is 22.23.5, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
-- **node 24** - REVIEW: upstream node 24 is 24.23.0, advisories.tsv is reviewed up to 24.22.1. Read the release notes for new security fixes and update the rules. - **watching: node**
-- **node 26** - REVIEW: upstream node 26 is 26.14.0, advisories.tsv is reviewed up to 26.12.1. Read the release notes for new security fixes and update the rules. - **watching: node**
+- **CVE-2026-126533** CVSS 8.8 HIGH - A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service accou… - **watching: kubernetes** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-126533)
+- **CVE-2026-124275** CVSS 8.0 HIGH - A security issue was discovered in Kubernetes where an authenticated user who can create or update a CustomResourceDefinition, and read its custom resources, may be able to execute arbitrary code as the kube-apiserver p… - **watching: kubernetes** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-124275)
+- **CVE-2026-143941** CVSS 7.5 HIGH - A use-after-free in Node.js HTTP/2 file responses lets a remote, unauthenticated client crash a server that uses stream.respondWithFD\(\). FileHandle::ReadStart\(\) hands the in-flight read to the libuv thread pool, but the… - **watching: node.js** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-143941)
+- **CVE-2026-143948** CVSS 7.5 HIGH - A denial of service in Node.js crypto lets a remote attacker block the event loop by supplying a PEM public key that carries Proc-Type: 4,ENCRYPTED and DEK-Info headers. When parsing PUBLIC KEY, RSA PUBLIC KEY and CERTI… - **watching: node.js** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-143948)
+- **go 1.26** - REVIEW: upstream go 1.26 is 1.26.12, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules. - **watching: go**
+- **go 1.27** - REVIEW: upstream go 1.27 is 1.27.5, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules. - **watching: go**
+- **node 22** - REVIEW: upstream node 22 is 22.24.0, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
+- **node 24** - REVIEW: upstream node 24 is 24.24.0, advisories.tsv is reviewed up to 24.22.1 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
+- **node 26** - REVIEW: upstream node 26 is 26.15.0, advisories.tsv is reviewed up to 26.12.1 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
 - **php 8.2** - REVIEW: upstream php 8.2 is 8.2.36, advisories.tsv is reviewed up to 8.2.35. Read the release notes for new security fixes and update the rules. - **watching: php**
 - **php 8.3** - REVIEW: upstream php 8.3 is 8.3.37, advisories.tsv is reviewed up to 8.3.36. Read the release notes for new security fixes and update the rules. - **watching: php**
 - **php 8.4** - REVIEW: upstream php 8.4 is 8.4.28, advisories.tsv is reviewed up to 8.4.27. Read the release notes for new security fixes and update the rules. - **watching: php**
@@ -17,51 +21,53 @@ Generated 2026-12-08 16:46 UTC by an automated job. Window: last 24 hours. Not a
 
 ## Actively exploited (CISA KEV, added in window)
 
-- **CVE-2026-145693** - Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation \(Cross-site Scripting\) Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-145693)
+- **CVE-2026-131530** - Cisco Secure Email Gateway - Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-131530)
+- **CVE-2026-142748** - Microsoft .NET Framework - Microsoft .NET Framework Code Injection Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)
+- **CVE-2026-144435** - F5 AI Guardrails and Red Team - F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-144435)
+- **CVE-2026-145717** - F5 BIG-IP APM - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code \('Eval Injection'\) Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)
 
 ## Critical new CVEs and CVEs about watched products (NVD)
 
-- **CVE-2026-120164** CVSS 10.0 CRITICAL - SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that sh… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-120164)
-- **CVE-2026-120171** CVSS 10.0 CRITICAL - A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized op… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-120171)
-- **CVE-2026-126124** CVSS 10.0 CRITICAL - Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management \(On-Prem\) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-126124)
-- **CVE-2026-129558** CVSS 10.0 CRITICAL - Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-129558)
-- **CVE-2026-129559** CVSS 10.0 CRITICAL - Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-129559)
-- **CVE-2026-129560** CVSS 10.0 CRITICAL - External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-129560)
-- **CVE-2026-129561** CVSS 10.0 CRITICAL - SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-5… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-129561)
-- **CVE-2026-146998** CVSS 10.0 CRITICAL - MISP delegates JSON encoding to the simdjson\_plus PHP extension \(version 1.0.0\) when it is installed. That extension's encoder contains a buffer overflow: it writes past its allocated buffer when encoding certain double… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-146998)
-- **CVE-2026-96783** CVSS 10.0 CRITICAL - MaxKey is a single sign-on and identity and access management \(IAM\) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. In 4.1.12 and earlier, the official MaxKey im… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-96783)
-- **CVE-2026-96784** CVSS 10.0 CRITICAL - MaxKey is a single sign-on and identity and access management \(IAM\) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the passkey registration inte… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-96784)
-- **CVE-2026-97388** CVSS 10.0 CRITICAL - The Syliud PayPal Plugin is the Sylius Core Team’s plugin for the PayPal Commerce Platform. Prior to 1.7.9 and 2.0.11, the unauthenticated refund webhook POST /paypal-webhook/api/, route sylius\_paypal\_webhook\_refund\_ord… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-97388)
-- **CVE-2026-107473** CVSS 9.9 CRITICAL - Server-Side Request Forgery Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Manager. This issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-32; JP1/Int… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-107473)
-- **CVE-2026-114765** CVSS 9.9 CRITICAL - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder. This issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A; Hitachi Advanced Data Binder: from 02-02 before… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-114765)
-- **CVE-2026-133354** CVSS 9.9 CRITICAL - A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager \(OLMv0\). When a ClusterServiceVersion lists a custom resource definition under customresourcedefinitions.owned, OLM generates a ClusterRole g… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-133354)
-- **CVE-2026-145737** CVSS 9.9 CRITICAL - In Solace Event Brokers before 10.26.11.15216, a stack-based buffer overflow in the SMF XA transaction control request parser in the message engine allows remote attackers to execute arbitrary code within the message en… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-145737)
-- **CVE-2026-76112** CVSS 9.9 CRITICAL - Dell ObjectScale, versions prior to ObjectScale 4.4.0.2, contains an Improper Authentication vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Unautho… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-76112)
-- **CVE-2026-107438** CVSS 9.8 CRITICAL - OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/Integrated Management - Manager. This issue affects JP1/Integrated Management 3 - Manager: from… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-107438)
-- **CVE-2026-107439** CVSS 9.8 CRITICAL - Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/Integrated Management - Manager. This issue affects JP1/Integrated Management 3 - Manager: from 13-00… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-107439)
-- **CVE-2026-110386** CVSS 9.8 CRITICAL - Heap-based Buffer Overflow Vulnerability in JP1/SNMP System Observer - Agent for Process. This issue affects JP1/SNMP System Observer - Agent for Process: from 11-00 before 12-00-03. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-110386)
-- **CVE-2026-110387** CVSS 9.8 CRITICAL - Improper Validation of Specified Quantity in Input Vulnerability in JP1/File Transmission Server/FTP. This issue affects JP1/File Transmission Server/FTP: from 11-00 before 13-00-06. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-110387)
-- **CVE-2026-110388** CVSS 9.8 CRITICAL - Path Traversal Vulnerability in JP1/File Transmission Server/FTP. This issue affects JP1/File Transmission Server/FTP: from 11-00 before 13-00-06. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-110388)
-- **CVE-2026-110389** CVSS 9.8 CRITICAL - Stack-based Buffer Overflow Vulnerability in JP1/SNMP System Observer. This issue affects JP1/SNMP System Observer: from 11-00 before 13-00-03. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-110389)
-- **CVE-2026-114747** CVSS 9.8 CRITICAL - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder. This issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A; Hitachi Advanced Data Binder: from 04-00 before… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-114747)
-- **CVE-2026-114748** CVSS 9.8 CRITICAL - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder. This issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A; Hitachi Advanced Data Binder: from 04-00 before… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-114748)
-- **CVE-2026-114771** CVSS 9.8 CRITICAL - Authentication Bypass Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder. This issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A; Hitachi Advanced Data Binder: from 02-01 befor… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-114771)
-- ...and 63 more (see the source).
+- **CVE-2026-126533** CVSS 8.8 HIGH - A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service accou… - **watching: kubernetes** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-126533)
+- **CVE-2026-124275** CVSS 8.0 HIGH - A security issue was discovered in Kubernetes where an authenticated user who can create or update a CustomResourceDefinition, and read its custom resources, may be able to execute arbitrary code as the kube-apiserver p… - **watching: kubernetes** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-124275)
+- **CVE-2026-143941** CVSS 7.5 HIGH - A use-after-free in Node.js HTTP/2 file responses lets a remote, unauthenticated client crash a server that uses stream.respondWithFD\(\). FileHandle::ReadStart\(\) hands the in-flight read to the libuv thread pool, but the… - **watching: node.js** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-143941)
+- **CVE-2026-143948** CVSS 7.5 HIGH - A denial of service in Node.js crypto lets a remote attacker block the event loop by supplying a PEM public key that carries Proc-Type: 4,ENCRYPTED and DEK-Info headers. When parsing PUBLIC KEY, RSA PUBLIC KEY and CERTI… - **watching: node.js** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-143948)
+- **CVE-2026-130526** CVSS 10.0 CRITICAL - ColdFusion is affected by an Improper Restriction of XML External Entity Reference \('XXE'\) vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this v… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-130526)
+- **CVE-2026-141501** CVSS 9.9 CRITICAL - Adobe Experience Manager is affected by an Improper Control of Generation of Code \('Code Injection'\) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attac… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141501)
+- **CVE-2026-144060** CVSS 9.9 CRITICAL - Unrestricted Upload of File with Dangerous Type vulnerability in Pdfcrowd Dev Team Save as PDF save-as-pdf-by-pdfcrowd allows Using Malicious Files.This issue affects Save as PDF: from n/a before 5.0.1. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-144060)
+- **CVE-2026-48739** CVSS 9.9 CRITICAL - Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. From 4.0.0 until 4.1.1, addServer\(\) and promote\(\) in app/Livewire/Project/Shared/Destination.php accept client-controll… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-48739)
+- **CVE-2026-48742** CVSS 9.9 CRITICAL - Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. From 4.0.0 until 4.1.1, app/Livewire/Project/Service/Index.php, app/Livewire/Project/Service/DatabaseBackups.php, and a… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-48742)
+- **CVE-2026-59737** CVSS 9.9 CRITICAL - Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. From 4.0.0-beta.436 until 4.2.0, Docker Compose resource creation is available to ordinary team members while validateD… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-59737)
+- **CVE-2026-79765** CVSS 9.9 CRITICAL - Termix is a web-based server management platform with SSH, RDP, and VNC connectivity. From 1.7.0 until 2.5.1, ssh/tunnel/connect matched attacker-controlled endpointHost text against every user's hosts through host-inte… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-79765)
+- **CVE-2026-140900** CVSS 9.8 CRITICAL - A security vulnerability in HCL Commerce 8.0.0.0 through 8.0.4.30 could allow denial of service, disclosure of user personal data, and performing of unauthorized administrative operations. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-140900)
+- **CVE-2026-144061** CVSS 9.8 CRITICAL - Incorrect Privilege Assignment vulnerability in Paul Ryan Authorizer authorizer allows Privilege Escalation.This issue affects Authorizer: from n/a through 3.17.3. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-144061)
+- **CVE-2026-146629** CVSS 9.8 CRITICAL - The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the \`Noakes\_Menu\_Manager::shortcode\(\)\` handler forwarding all shortcode attrib… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-146629)
+- **CVE-2026-86329** CVSS 9.8 CRITICAL - A flaw was found in the account\_api.create\_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrati… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-86329)
+- **CVE-2026-132874** CVSS 9.6 CRITICAL - Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery \(SSRF\) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthor… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-132874)
+- **CVE-2026-141165** CVSS 9.6 CRITICAL - Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue requires… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141165)
+- **CVE-2026-141685** CVSS 9.6 CRITICAL - Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. \(Chromium security severity… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141685)
+- **CVE-2026-141691** CVSS 9.6 CRITICAL - Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. \(Chromium security severity: Critical\) - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141691)
+- **CVE-2026-141692** CVSS 9.6 CRITICAL - Out of bounds write in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. \(Chromium security severity: Critical\) - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141692)
+- **CVE-2026-141700** CVSS 9.6 CRITICAL - Use after free in Linux Toolkit Theming in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. \(Chromium s… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141700)
+- **CVE-2026-141701** CVSS 9.6 CRITICAL - Use after free in Chromoting in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via crafted network traffic. \(Chromium security severity: High\) - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141701)
+- **CVE-2026-141702** CVSS 9.6 CRITICAL - Use after free in PageInfo in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted Chrome extension. \(Chro… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141702)
+- **CVE-2026-141707** CVSS 9.6 CRITICAL - Use after free in Blink AI in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. \(Chromium security severity: High\) - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141707)
+- **CVE-2026-141710** CVSS 9.6 CRITICAL - Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. \(Chr… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-141710)
+- ...and 144 more (see the source).
 
 ## GitHub reviewed advisories (critical, plus high in watched ecosystems)
 
-- **GHSA-h9jm-vfr6-ppcp** CRITICAL - Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys (go:github.com/versity/versitygw \(fixed 1.7.0\)) - [source](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
-- **GHSA-rh46-vc3j-w2w3** CRITICAL - OpenBao - Internal Operation Dispatching Leads to Token Creation (go:github.com/openbao/openbao, go:github.com/openbao/openbao/v2 \(fixed 2.6.2\)) - [source](https://github.com/advisories/GHSA-rh46-vc3j-w2w3)
-- **GHSA-2756-j7rr-9464** HIGH - unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass (npm:unzipper \(fixed 0.12.4\)) - [source](https://github.com/advisories/GHSA-2756-j7rr-9464)
-- **GHSA-374v-j3m9-frpm** HIGH - phonenumbers: Remote panic in Parse\(\) via crafted RFC3966 input with \`tel:\` after \`;phone-context=\` (go:github.com/nyaruka/phonenumbers \(fixed 1.8.1\), go:github.com/nyaruka/phonenumbers/v2 \(fixed 2.0.4\)) - [source](https://github.com/advisories/GHSA-374v-j3m9-frpm)
-- **GHSA-4j3m-92w4-89g3** HIGH - Versity Gateway: CopyObject/UploadPartCopy object-key path traversal (go:github.com/versity/versitygw \(fixed 1.7.0\)) - [source](https://github.com/advisories/GHSA-4j3m-92w4-89g3)
-- **GHSA-5r4m-2pw8-7gvw** HIGH - express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter (npm:express-restify-mongoose \(fixed 9.0.13\)) - [source](https://github.com/advisories/GHSA-5r4m-2pw8-7gvw)
-- **GHSA-647v-fx48-f595** HIGH - whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS (npm:whatsapp-api-js \(fixed 6.2.2\)) - [source](https://github.com/advisories/GHSA-647v-fx48-f595)
-- **GHSA-7fcv-4hr6-54fw** HIGH - Mobile Next: HTTP server mode is reachable from the network without authentication (npm:@​mobilenext/mobile-mcp \(fixed 0.0.51\)) - [source](https://github.com/advisories/GHSA-7fcv-4hr6-54fw)
-- **GHSA-c57w-9q2x-54pc** HIGH - Morgan: Path traversal via attacker-controlled filenames and URLs from a package index (pip:morgan \(fixed 0.15.0\)) - [source](https://github.com/advisories/GHSA-c57w-9q2x-54pc)
-- **GHSA-grm3-hcqf-hm28** HIGH - EverOS: Path traversal in the knowledge document upload via unvalidated filename (pip:everos \(fixed 1.1.4\), pip:everos \(fixed 1.2.1\)) - [source](https://github.com/advisories/GHSA-grm3-hcqf-hm28)
-- **GHSA-qvr7-q37g-v896** HIGH - d9: Directus Has a Missing Cross-Origin Opener Policy (npm:@​wbce-d9/api \(fixed 12.5.11\)) - [source](https://github.com/advisories/GHSA-qvr7-q37g-v896)
-- **GHSA-x88r-fhx7-52h6** HIGH - Nextcloud MCP Server: Unauthenticated cross-user scope tampering &amp; disclosure on the user-management API \(\`/users/{id}/scopes\` &amp; \`/access\`\) (pip:nextcloud-mcp-server \(fixed 0.126.4\)) - [source](https://github.com/advisories/GHSA-x88r-fhx7-52h6)
+- **GHSA-2grc-qr7q-6m36** CRITICAL - Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary (go:gogs.io/gogs \(fixed 0.14.4\)) - [source](https://github.com/advisories/GHSA-2grc-qr7q-6m36)
+- **GHSA-qmhq-mh7j-xr7c** CRITICAL - MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (npm:mongodb \(fixed 7.8.0\)) - [source](https://github.com/advisories/GHSA-qmhq-mh7j-xr7c)
+- **GHSA-2cjj-h43h-m6xj** HIGH - dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass (npm:@​phala/dcap-qvl \(fixed 0.5.3\)) - [source](https://github.com/advisories/GHSA-2cjj-h43h-m6xj)
+- **GHSA-68x5-h4fj-7x4j** HIGH - Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook (composer:sylius/paypal-plugin \(fixed 1.7.9\), composer:sylius/paypal-plugin \(fixed 2.0.11\)) - [source](https://github.com/advisories/GHSA-68x5-h4fj-7x4j)
+- **GHSA-77w5-j825-v4qm** HIGH - MongoDB Node.js driver timeout can expose other users’ database replies (npm:mongodb \(fixed 6.22.0\), npm:mongodb \(fixed 7.8.0\)) - [source](https://github.com/advisories/GHSA-77w5-j825-v4qm)
+- **GHSA-783c-g97w-mq7q** HIGH - d9 webhook flow error responses can expose sensitive data (npm:@​wbce-d9/api \(fixed 12.5.11\)) - [source](https://github.com/advisories/GHSA-783c-g97w-mq7q)
+- **GHSA-79vf-xh44-8cpm** HIGH - django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup (pip:django-cms \(fixed 5.0.12\), pip:django-cms \(fixed 5.1.3\)) - [source](https://github.com/advisories/GHSA-79vf-xh44-8cpm)
+- **GHSA-f5mx-f697-fcp9** HIGH - ESPHome: XSS via malformed SSID in the captive portal (pip:esphome \(fixed 2026.7.3\)) - [source](https://github.com/advisories/GHSA-f5mx-f697-fcp9)
+- **GHSA-h8wf-g76c-wjwg** HIGH - frontmcp install writes outside \~/.frontmcp via manifest name path traversal (npm:frontmcp \(fixed 1.5.7\)) - [source](https://github.com/advisories/GHSA-h8wf-g76c-wjwg)
+- **GHSA-mgh6-c957-m897** HIGH - Terragrunt: CAS Git source \`ref\` values can execute local commands through \`git fetch\` (go:github.com/gruntwork-io/terragrunt \(fixed 1.1.1\)) - [source](https://github.com/advisories/GHSA-mgh6-c957-m897)
+- **GHSA-vwcw-r26r-22cc** HIGH - Delegated django CMS administrators can take over superuser accounts (pip:django-cms \(fixed 5.0.10\), pip:django-cms \(fixed 5.1.1\)) - [source](https://github.com/advisories/GHSA-vwcw-r26r-22cc)
 
 ## Node.js releases in window
 
@@ -71,11 +77,11 @@ No Node.js release in the window.
 
 | Runtime | Branch | Upstream latest | advisories.tsv fixed | Reviewed up to |
 |---|---|---|---|---|
-| go | 1.26 | 1.26.11 | 1.26.10 | - |
-| go | 1.27 | 1.27.4 | 1.27.3 | - |
-| node | 22 | 22.23.5 | 22.23.4 | - |
-| node | 24 | 24.23.0 | 24.22.1 | - |
-| node | 26 | 26.14.0 | 26.12.1 | - |
+| go | 1.26 | 1.26.12 | 1.26.10 | - |
+| go | 1.27 | 1.27.5 | 1.27.3 | - |
+| node | 22 | 22.24.0 | 22.23.4 | - |
+| node | 24 | 24.24.0 | 24.22.1 | - |
+| node | 26 | 26.15.0 | 26.12.1 | - |
 | node | 27 | 27.0.0-alpha.0.2.0 | - | - |
 | php | 8.2 | 8.2.36 | 8.2.35 | - |
 | php | 8.3 | 8.3.37 | 8.3.36 | - |
@@ -86,10 +92,10 @@ No Node.js release in the window.
 
 | Source | Status | Items | Note |
 |---|---|---|---|
-| CISA Known Exploited Vulnerabilities | OK | 1 | catalog 2026.12.07 |
-| NVD \(new CVEs\) | OK | 88 | 854 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 24 more only mention one \(apps, plugins, libraries\) and are not… |
-| GitHub Advisory Database | OK | 12 | critical in all ecosystems; high only for composer, go, npm, pip |
-| nodejs.org release index | OK | 0 | 886 versions in index |
+| CISA Known Exploited Vulnerabilities | OK | 4 | catalog 2026.12.09 |
+| NVD \(new CVEs\) | OK | 169 | 1328 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 63 more only mention one \(apps, plugins, libraries\) and are not… |
+| GitHub Advisory Database | OK | 11 | critical in all ecosystems; high only for composer, go, npm, pip |
+| nodejs.org release index | OK | 0 | 889 versions in index |
 | go.dev downloads | OK | 0 | branches: 1.26, 1.27 |
 | php.net releases | OK | 0 | branches: 8.2, 8.3, 8.4, 8.5 |
 
