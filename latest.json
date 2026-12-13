@@ -112,516 +112,55 @@
     }
   ],
   "complete": true,
-  "generated_at": "2026-12-12T20:46:34Z",
+  "generated_at": "2026-12-13T19:57:56Z",
   "items": {
-    "ghsa": [
-      {
-        "alert": false,
-        "cve": "CVE-2026-135352",
-        "date": "2026-12-11",
-        "id": "GHSA-4jrm-58g5-fxfv",
-        "packages": [
-          "nuget:microsoft.native.quic.msquic.schannel (fixed 2.5.14)",
-          "nuget:microsoft.native.quic.msquic.openssl (fixed 2.5.14)",
-          "nuget:microsoft.native.quic.msquic.schannel (fixed 2.6.5)",
-          "nuget:microsoft.native.quic.msquic.openssl (fixed 2.6.5)"
-        ],
-        "severity": "CRITICAL",
-        "source": "ghsa",
-        "title": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-        "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-12",
-        "id": "GHSA-hmvv-g278-4x95",
-        "packages": [
-          "npm:@convex-dev/auth (fixed 0.0.98)"
-        ],
-        "severity": "CRITICAL",
-        "source": "ghsa",
-        "title": "Convex-dev/auth: Account takeover via verification-code brute force",
-        "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-11",
-        "id": "GHSA-xgmw-vgg5-rr4v",
-        "packages": [
-          "nuget:Microsoft.NETCore.App.Runtime.win-arm64 (fixed 10.0.16)",
-          "nuget:Microsoft.NETCore.App.Runtime.win-x64 (fixed 10.0.16)",
-          "nuget:Microsoft.NETCore.App.Runtime.win-x86 (fixed 10.0.16)",
-          "nuget:Microsoft.NETCore.App.Runtime.win-arm64 (fixed 11.0.1)"
-        ],
-        "severity": "CRITICAL",
-        "source": "ghsa",
-        "title": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-        "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-95858",
-        "date": "2026-12-11",
-        "id": "GHSA-xv5j-cwgj-22r4",
-        "packages": [
-          "npm:@circleci/mcp-server-circleci (fixed 0.19.2)"
-        ],
-        "severity": "CRITICAL",
-        "source": "ghsa",
-        "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
-        "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-11",
-        "id": "GHSA-3422-566c-6jgv",
-        "packages": [
-          "npm:@wbce-d9/api (fixed 12.9.1)",
-          "npm:@wbce-d9/directus9 (fixed 12.0.29)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-        "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-95857",
-        "date": "2026-12-11",
-        "id": "GHSA-4pxc-9x5p-39fc",
-        "packages": [
-          "npm:@circleci/mcp-server-circleci (fixed 0.19.1)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
-        "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-130175",
-        "date": "2026-12-12",
-        "id": "GHSA-8hq6-r8cw-gqwh",
-        "packages": [
-          "composer:snipe/snipe-it (fixed 8.8.0)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "Snipe-IT: FMCS tenant isolation bypass for company-less users \u2014 regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
-        "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-11",
-        "id": "GHSA-g5c8-w9fp-h5vm",
-        "packages": [
-          "npm:convex-helpers (fixed 0.1.127)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "convex-helpers stream and paginator cursors can bypass index range constraints",
-        "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-77566",
-        "date": "2026-12-11",
-        "id": "GHSA-gxhm-8569-26mq",
-        "packages": [
-          "go:github.com/l3montree-dev/devguard (fixed 1.9.1)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
-        "url": "https://github.com/advisories/GHSA-gxhm-8569-26mq",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "CVE-2026-85280",
-        "date": "2026-12-11",
-        "id": "GHSA-hwp8-w8pv-xq8f",
-        "packages": [
-          "go:github.com/go-openapi/swag/yamlutils (fixed 0.27.1)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (DoS)",
-        "url": "https://github.com/advisories/GHSA-hwp8-w8pv-xq8f",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-12",
-        "id": "GHSA-p8mc-r577-q897",
-        "packages": [
-          "npm:convex (fixed 1.41.0)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-        "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-12",
-        "id": "GHSA-qw8j-4xj7-6f28",
-        "packages": [
-          "npm:convex (fixed 1.48.0)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "convex: DNS rebinding can execute code on a developer\u2019s computer in anonymous mode",
-        "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-11",
-        "id": "GHSA-vj8w-6ggc-jp53",
-        "packages": [
-          "npm:@wbce-d9/api (fixed 12.9.1)",
-          "npm:@wbce-d9/directus9 (fixed 12.0.29)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-        "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "cve": "",
-        "date": "2026-12-11",
-        "id": "GHSA-x6rf-prwv-q8pp",
-        "packages": [
-          "npm:@wbce-d9/api (fixed 12.9.1)",
-          "npm:@wbce-d9/directus9 (fixed 12.0.29)"
-        ],
-        "severity": "HIGH",
-        "source": "ghsa",
-        "title": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-        "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
-        "watch": []
-      }
-    ],
+    "ghsa": [],
     "go": [],
-    "kev": [
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "detail": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-        "due": "2026-12-14",
-        "id": "CVE-2026-140097",
-        "ransomware": false,
-        "source": "kev",
-        "title": "Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-        "watch": []
-      }
-    ],
+    "kev": [],
     "node": [],
     "nvd": [
       {
         "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-130877",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster administrator privileges.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-137009",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.8, an authenticated non-admin HestiaCP user can supply crafted snapshot or restore-target values to web/schedule/restore/incremental/index.php. bin/v-schedule-user-restore-restic receives the original argument bytes after the first shell hop and writes them unescaped into the root-executed $HESTIA/data/queue/backup.pipe queue, allowing a single quote to terminate the queued argument and inject commands that execute as root when the backup queue runs. This issue is fixed in version 1.9.8.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137009",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-62261",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute arbitrary code before the runtime-only org.kohsuke.groovy.sandbox controls apply. CompilerConfiguration lacks a SecureASTCustomizer and does not reject these transformations. An authenticated user with script validation or creation rights in any realm, including a delegated realm administrator authorized through realm MODIFY delegation at /json/{realm}/scripts, can execute operating-system commands as the OpenAM JVM user and compromise the entire instance and every hosted realm or tenant. Validation alone triggers compilation, without persisting or executing the script through a scripting flow. The SecurityManager backstop is ineffective on modern JDKs and returns null on JDK 24 and later. This issue is fixed in version 16.1.2.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-84979",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.5, an authenticated low-privilege HestiaCP user can submit a cron command that bin/v-add-cron-job processes with an unquoted echo invocation, allowing newline injection into cron.conf. func/main.sh parse_object_kv_list then captures output from a sandboxed eval and evaluates matching key-value output again in the root caller, allowing attacker-controlled command substitution to execute as root during cron synchronization. This issue is fixed in version 1.9.5.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84979",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-84981",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.5, an authenticated HestiaCP user can store crafted values in cron.conf, DNS TXT records, or mail forward addresses that are later processed by func/main.sh parse_object_kv_list. The function captures trace and command output from a sandboxed eval, splits that output, and evaluates accepted key-value lines again in the root caller, allowing command substitution in a stored value to execute as root. This issue is fixed in version 1.9.5.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84981",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-84984",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, a low-privilege HestiaCP user can create a quote-bearing directory path and store it in the CUSTOM_DOCROOT, CUSTOM_PHPROOT, or FTP_PATH field of web.conf. bin/v-search-user-object evaluates matched configuration data before validating its type, so opening the panel search feature can interpret command substitution from the stored path in a root process and execute arbitrary commands as root. This issue is fixed in version 1.9.7.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84984",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2025-8387",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-84976",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.6, when the web terminal is enabled, an unauthenticated attacker can place a user|s: serialized field marker in an HTTP header that web/inc/main.php stores in the user_combined_ip value under /usr/local/hestia/data/sessions/. src/deb/web-terminal/server.js parses the same session file with plain string splitting rather than PHP serialization semantics and does not require an authenticated user field, so the injected marker can be interpreted as the root username and the root-running terminal service can spawn a root shell. This issue is fixed in version 1.9.6.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84976",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-86037",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, IMAP attachment handling in api/imap-client/imap_client.py uses the raw MIME Content-Disposition filename in os.path.join without restricting the result to the temporary directory. When an administrator has enabled email integration for a group, an unauthenticated sender able to email the monitored inbox can supply relative traversal components or an absolute attachment path and cause attacker-controlled attachment bytes to overwrite files accessible to the API process. Only the declared image or PDF MIME type is checked, and empty sender and subject allow-lists accept all messages by default. The same unsanitized filename also reaches downstream Go path construction in api/internal/wranglerasynq/email.go and the stored FileData.Name. Unlike HTTP multipart uploads, email attachment filenames do not receive basename normalization. Overwriting an imported Python module can execute attacker-controlled code on the next poll; the shipped root-running images permit full container compromise, while non-root deployments limit reachable files but can still expose process-owned executable code. This issue is fixed in 7.1.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86037",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150428",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150514",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/create requests, bind-backed named volumes, VolumesFrom, or unparseable JSON bodies to mount host directories and read or modify host files.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150683",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150684",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150703",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the Administrator permission in the server where the command was run. The bot did not check which server that was, registered its commands in every server it joined, kept one set of settings for all of them, and did not leave servers other than the Postiz one.\n\nAnyone who held the Administrator permission in another server the bot had joined could therefore use every administrator function: change the bot's integrations and settings, add themselves to the billing dashboard's allowed users, and use the billing commands that refund payments and cancel or change subscriptions of Postiz customers.\n\nDiscord applications can be added to any server by anyone unless the application's owner turns off public installation, which is the default for a new application.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150703",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-77279",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the DSMLv2 SOAP gateway, opendj-dsml-servlet, dereferences attacker-supplied xsd:anyURI values server-side without a scheme allowlist, egress filtering or a size cap, and is reachable without authentication by default. A remote unauthenticated attacker can submit a DSML add or modify request containing a URI that causes server-side requests to internal services and cloud metadata endpoints. The same dereferencing operation permits local file disclosure through file: URIs and memory-exhaustion denial of service through unbounded response reads. This issue is fixed in version 5.1.2.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77279",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150421",
+        "date": "2026-12-13",
+        "id": "CVE-2026-150454",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421",
+        "title": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-150443",
+        "date": "2026-12-13",
+        "id": "CVE-2026-150458",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability that allows attackers to inject T-SQL by supplying column names containing unescaped closing brackets to BulkLoad.addColumn(). When applications derive column names from attacker input, a ']' prematurely closes the delimited identifier in bulk insert SQL, letting attackers execute statements with the application's database privileges.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150443",
+        "title": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150649",
+        "date": "2026-12-13",
+        "id": "CVE-2026-151073",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+        "title": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as root.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150504",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150504",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-97386",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls pickle.loads on untrusted peer data before _verify_signature checks the message signature. An attacker able to reach the socket can supply crafted pickle data that executes arbitrary code before signature verification occurs. Message-signature authentication therefore cannot protect the deserialization step. Network reachability remains a prerequisite; SSL-based authentication and rate limiting are separate deployment controls, not a correction of the unsafe ordering. This issue is fixed in version 0.8.2.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97386",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-11",
-        "id": "CVE-2026-102348",
+        "date": "2026-12-13",
+        "id": "CVE-2026-151064",
         "score": 9.1,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, the /api/invoice/rossum/get-rossum-embedded-url POST endpoint insufficiently validates the rossum_annotation_url request parameter before using the supplied URL for a backend HTTP request. An authenticated attacker, including a low-privileged user, can direct that request to an external or internal destination. When a valid Rossum integration token is available, the application automatically attaches the Rossum bearer token, allowing credential disclosure and internal network reconnaissance; the exposed token can grant access to the organization's information stored in Rossum. The published reproduction modified the token helper to simulate a valid Rossum session, so exploitation on an unmodified deployment requires confirmation of the working integration. This issue is fixed in version 0.18.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102348",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-144982",
-        "score": 9.1,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic.\n\nMint installs a default partial_chain handler that returns as the trusted anchor any certificate in the server's chain whose public key matches a certificate in the trust store. When that certificate is the server's own end-entity certificate, OTP validates an empty path from it and doesn't check the hostname. A client that trusts an end-entity certificate, for example to pin one server, therefore accepts that server for every hostname, as long as the server sends its issuer's certificate after it. The holder of that certificate's key can also sign a new certificate for any hostname with it and send the new certificate followed by the trusted one, which the handler then returns as the anchor.\n\nThis issue affects mint: from 0.1.0 before 1.12.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144982",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150674",
-        "score": 9.1,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords. Attackers controlling an accent-variant email address can request a reset via requestPasswordResetEmailOTP or forgetPasswordEmailOTP on accent-insensitive databases, receiving the victim's OTP to take over the account.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150674",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150675",
-        "score": 9.1,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "@better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability that lets attackers skip two-factor authentication using desktop authorization codes issued before the second factor. Attackers who know a user's password can complete the first factor in the desktop sign-in flow and exchange the code at the electron token endpoint for a full session.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150675",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150681",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race. Attackers can rename a profile away and back around a PUT/PATCH to store raw.lxc keys, running commands as root on the host or crashing the daemon.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150681",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-12",
-        "id": "CVE-2026-150682",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a restricted TLS certificate can renew it through the trust API while another request is in flight, gaining full access to the server and host root.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150682",
+        "title": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. Attackers holding a forwarded or intercepted unsubscribe link can submit the uncleared emailcode with the victim's handle to reset.php, setting a new password and logging in as the victim.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151064",
         "watch": []
       }
     ],
@@ -629,21 +168,21 @@
   },
   "sources": [
     {
-      "count": 1,
+      "count": 0,
       "label": "CISA Known Exploited Vulnerabilities",
       "name": "kev",
       "note": "catalog 2026.12.11",
       "ok": true
     },
     {
-      "count": 26,
+      "count": 4,
       "label": "NVD (new CVEs)",
       "name": "nvd",
-      "note": "280 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 30 more only mention one (apps, plugins, libraries) and are not listed",
+      "note": "165 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 4 more only mention one (apps, plugins, libraries) and are not listed",
       "ok": true
     },
     {
-      "count": 14,
+      "count": 0,
       "label": "GitHub Advisory Database",
       "name": "ghsa",
       "note": "critical in all ecosystems; high only for composer, go, npm, pip",
