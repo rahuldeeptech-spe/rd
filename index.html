@@ -7,22 +7,23 @@
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #8884;padding:.4rem;text-align:left;vertical-align:top}
 @media(max-width:600px){td:nth-child(3){display:none}th:nth-child(3){display:none}}</style></head>
 <body><h1>Security report</h1>
-<p>Generated 2026-12-17T11:42:52Z. <a href="feed.xml">Atom feed</a> · <a href="https://github.com/rahuldeeptech-spe/rd">Source and checker (patchcheck)</a>.
+<p>Generated 2026-12-18T11:22:26Z. <a href="feed.xml">Atom feed</a> · <a href="https://github.com/rahuldeeptech-spe/rd">Source and checker (patchcheck)</a>.
 Check your own server: <code>curl -fsSLO https://github.com/rahuldeeptech-spe/rd/releases/latest/download/install.sh &amp;&amp; bash install.sh</code></p>
 <table><thead><tr><th>ID</th><th>Severity</th><th>Date</th><th>What</th></tr></thead><tbody>
-<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-38474">CVE-2024-38474</a></td><td></td><td>2026-12-16</td><td>Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability</td></tr>
-<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152995">CVE-2026-152995</a></td><td>HIGH</td><td>2026-12-16</td><td>Docker Desktop Enhanced Container Isolation (ECI) left sensitive VM device nodes world-readable and writable. An attacker in an ECI container given a VM block device, through privileged mode or an explicit device mappin…</td></tr>
-<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154488">CVE-2026-154488</a></td><td>UNSCORED</td><td>2026-12-16</td><td>In containerd 2.2 before 2.2.10 and 2.3 before 2.3.7 on Linux, the CRI plugin leaks read-only mounts and pinned snapshots when restoring a container from a checkpoint image fails. Repeatedly creating containers from a c…</td></tr>
-<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154489">CVE-2026-154489</a></td><td>UNSCORED</td><td>2026-12-16</td><td>In containerd 2.0 before 2.0.14, 2.2 before 2.2.10, 2.3 before 2.3.7 and 2.4 before 2.4.2, an image pull writes layer data into the content store without limiting the incoming bytes to the layer&#x27;s declared size before i…</td></tr>
-<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154490">CVE-2026-154490</a></td><td>UNSCORED</td><td>2026-12-16</td><td>In containerd 2.2 before 2.2.10, 2.3 before 2.3.7 and 2.4 before 2.4.2, a registry can crash the containerd daemon during an image pull when parallel layer fetch is enabled. A crafted Content-Length header in the regist…</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150630">CVE-2026-150630</a></td><td>CRITICAL</td><td>2026-12-17</td><td>PHP Apache module memory corruption after an included script is aborted.
+
+PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-s…</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151113">CVE-2026-151113</a></td><td>CRITICAL</td><td>2026-12-17</td><td>PHP Apache module use-after-free during internal redirects.
+
+PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still han…</td></tr>
 <tr><td>go 1.26</td><td></td><td></td><td>REVIEW: upstream go 1.26 is 1.26.12, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules.</td></tr>
 <tr><td>go 1.27</td><td></td><td></td><td>REVIEW: upstream go 1.27 is 1.27.5, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules.</td></tr>
 <tr><td>node 22</td><td></td><td></td><td>REVIEW: upstream node 22 is 22.24.0, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules.</td></tr>
 <tr><td>node 24</td><td></td><td></td><td>REVIEW: upstream node 24 is 24.24.0, advisories.tsv is reviewed up to 24.22.1 and upstream marks it a security release. Read the release notes for new security fixes and update the rules.</td></tr>
-<tr><td>node 26</td><td></td><td></td><td>REVIEW: upstream node 26 is 26.15.0, advisories.tsv is reviewed up to 26.12.1 and upstream marks it a security release. Read the release notes for new security fixes and update the rules.</td></tr>
-<tr><td>php 8.2</td><td></td><td></td><td>REVIEW: upstream php 8.2 is 8.2.36, advisories.tsv is reviewed up to 8.2.35. Read the release notes for new security fixes and update the rules.</td></tr>
-<tr><td>php 8.3</td><td></td><td></td><td>REVIEW: upstream php 8.3 is 8.3.37, advisories.tsv is reviewed up to 8.3.36. Read the release notes for new security fixes and update the rules.</td></tr>
-<tr><td>php 8.4</td><td></td><td></td><td>REVIEW: upstream php 8.4 is 8.4.28, advisories.tsv is reviewed up to 8.4.27. Read the release notes for new security fixes and update the rules.</td></tr>
-<tr><td>php 8.5</td><td></td><td></td><td>REVIEW: upstream php 8.5 is 8.5.13, advisories.tsv is reviewed up to 8.5.12. Read the release notes for new security fixes and update the rules.</td></tr>
+<tr><td>node 26</td><td></td><td></td><td>REVIEW: upstream node 26 is 26.15.1, advisories.tsv is reviewed up to 26.12.1. Read the release notes for new security fixes and update the rules.</td></tr>
+<tr><td>php 8.2</td><td></td><td></td><td>REVIEW: upstream php 8.2 is 8.2.37, advisories.tsv is reviewed up to 8.2.35. Read the release notes for new security fixes and update the rules.</td></tr>
+<tr><td>php 8.3</td><td></td><td></td><td>REVIEW: upstream php 8.3 is 8.3.38, advisories.tsv is reviewed up to 8.3.36. Read the release notes for new security fixes and update the rules.</td></tr>
+<tr><td>php 8.4</td><td></td><td></td><td>REVIEW: upstream php 8.4 is 8.4.29, advisories.tsv is reviewed up to 8.4.27. Read the release notes for new security fixes and update the rules.</td></tr>
+<tr><td>php 8.5</td><td></td><td></td><td>REVIEW: upstream php 8.5 is 8.5.14, advisories.tsv is reviewed up to 8.5.12. Read the release notes for new security fixes and update the rules.</td></tr>
 <tr><td>node 27</td><td></td><td></td><td>REVIEW: new node branch 27 exists upstream but advisories.tsv has no rule for it (it falls back to the &#x27;newer&#x27; rule).</td></tr>
 </tbody></table></body></html>
