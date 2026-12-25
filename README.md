@@ -1,10 +1,9 @@
-# Security report 2026-12-24
+# Security report 2026-12-25
 
-Generated 2026-12-24 12:31 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
+Generated 2026-12-25 12:16 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
 
-## Needs attention (11)
+## Needs attention (10)
 
-- **CVE-2026-159181** CVSS 8.2 HIGH - python-hdwallet before 3.8.1 contains a cryptographically weak pseudo-random number generator vulnerability in generate\_passphrase\(\) in hdwallet/utils.py that uses random.choice from Python's Mersenne Twister module. At… - **watching: python** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159181)
 - **go 1.26** - REVIEW: upstream go 1.26 is 1.26.12, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules. - **watching: go**
 - **go 1.27** - REVIEW: upstream go 1.27 is 1.27.5, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules. - **watching: go**
 - **node 22** - REVIEW: upstream node 22 is 22.24.0, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
@@ -18,47 +17,36 @@ Generated 2026-12-24 12:31 UTC by an automated job. Window: last 24 hours. Not a
 
 ## Actively exploited (CISA KEV, added in window)
 
-- **CVE-2026-125615** - Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)
-- **CVE-2026-144980** - Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
-- **CVE-2026-156441** - Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)
-- **CVE-2026-156442** - Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
+No new entries in the window.
 
 ## Critical new CVEs and CVEs about watched products (NVD)
 
-- **CVE-2026-159181** CVSS 8.2 HIGH - python-hdwallet before 3.8.1 contains a cryptographically weak pseudo-random number generator vulnerability in generate\_passphrase\(\) in hdwallet/utils.py that uses random.choice from Python's Mersenne Twister module. At… - **watching: python** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159181)
-- **CVE-2026-158912** CVSS 10.0 CRITICAL - A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging \(NPM\) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduc… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158912)
-- **CVE-2026-158921** CVSS 10.0 CRITICAL - A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance \(MiVB SVI\) which, if… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158921)
-- **CVE-2026-158923** CVSS 10.0 CRITICAL - A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance \(MiVB SVI\) which, if successfully exploited,… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158923)
-- **CVE-2026-159152** CVSS 10.0 CRITICAL - facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh\_\* options. Attackers can reque… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159152)
-- **CVE-2026-158191** CVSS 9.9 CRITICAL - A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in their own namespace. Peerpods This gives tenants the ability to delete custom PeerPods that name an arbitrary cl… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158191)
-- **CVE-2026-159194** CVSS 9.9 CRITICAL - Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull\_request\_target event \(with access to repository secrets\) because a pull request can be created with an unintend… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159194)
-- **CVE-2026-125351** CVSS 9.8 CRITICAL - IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands d… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-125351)
-- **CVE-2026-14284** CVSS 9.8 CRITICAL - A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from\_config\(\) or keras.Sequential.from\_… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-14284)
-- **CVE-2026-158924** CVSS 9.8 CRITICAL - A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video Conferencing \(AWV\) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158924)
-- **CVE-2026-17205** CVSS 9.8 CRITICAL - IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper auth… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-17205)
-- **CVE-2026-19235** CVSS 9.8 CRITICAL - Improper neutralization of special elements used in an SQL command \('SQL injection'\) vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection. This issue affects Kargo CRM: from 03.045 before 04.0268. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-19235)
-- **CVE-2026-154786** CVSS 9.6 CRITICAL - Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page pat… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-154786)
-- **CVE-2026-19180** CVSS 9.4 CRITICAL - Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3.0. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-19180)
-- **CVE-2026-154967** CVSS 9.3 CRITICAL - Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder al… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-154967)
-- **CVE-2026-154989** CVSS 9.3 CRITICAL - Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5 - The search filter of the frontend heatmap view was used in an SQL query without esc… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-154989)
-- **CVE-2026-155818** CVSS 9.3 CRITICAL - Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set\_wifi\_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the reque… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-155818)
-- **CVE-2026-155832** CVSS 9.3 CRITICAL - NocoBase @​nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every bloc… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-155832)
-- **CVE-2026-158535** CVSS 9.3 CRITICAL - A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466\_B20250825/9.3.5u.6468\_84ad6c0\_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158535)
-- **CVE-2026-158537** CVSS 9.3 CRITICAL - A vulnerability was detected in Tenda FH1201 1.2.0.19\(946\). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158537)
-- **CVE-2026-158539** CVSS 9.3 CRITICAL - A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be la… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158539)
-- **CVE-2026-158540** CVSS 9.3 CRITICAL - A vulnerability was found in Tenda AC8 02.03.01.90\_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow.… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158540)
-- **CVE-2026-158779** CVSS 9.3 CRITICAL - Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158779)
-- **CVE-2026-158813** CVSS 9.3 CRITICAL - Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig\(\) that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158813)
-- **CVE-2026-158879** CVSS 9.3 CRITICAL - InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser\(\) that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can registe… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-158879)
-- ...and 21 more (see the source).
+- **CVE-2026-159443** CVSS 10.0 CRITICAL - facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the defaul… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159443)
+- **CVE-2026-128955** CVSS 9.8 CRITICAL - Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128955)
+- **CVE-2026-159562** CVSS 9.4 CRITICAL - Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159562)
+- **CVE-2026-159564** CVSS 9.4 CRITICAL - Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCh… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159564)
+- **CVE-2026-159640** CVSS 9.4 CRITICAL - Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand\(\) that allows authenticated users to inject shell commands via an unsanitized patch filePath.… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159640)
+- **CVE-2020-37295** CVSS 9.3 CRITICAL - node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add\(\) function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add\(\) can… - [source](https://nvd.nist.gov/vuln/detail/CVE-2020-37295)
+- **CVE-2026-113346** CVSS 9.3 CRITICAL - Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute arbitra… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-113346)
+- **CVE-2026-143802** CVSS 9.3 CRITICAL - Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another custome… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-143802)
+- **CVE-2026-159417** CVSS 9.3 CRITICAL - Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl\(\) that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Atta… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159417)
+- **CVE-2026-159568** CVSS 9.3 CRITICAL - Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored cross-site scripting vulnerability in the unauthenticated /api/badge endpoint, which inserts Application health status, syn… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159568)
+- **CVE-2026-159700** CVSS 9.3 CRITICAL - TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payl… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159700)
+- **CVE-2026-155576** CVSS 9.2 CRITICAL - Joomla Extension - joomcoder.com - Unauthenticated remote code execution through file fields in JoomCCK extension 1.0-6.4.8 - The record copy task processed submitted file names of upload fields before the field access… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-155576)
+- **CVE-2026-159420** CVSS 9.1 CRITICAL - Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl\(\) that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159420)
+- **CVE-2026-159421** CVSS 9.1 CRITICAL - Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl\(\) and verifyCodeOnly\(\) that allows unauthenticated attackers to bypass sign-in rate limit… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159421)
+- **CVE-2026-159425** CVSS 9.1 CRITICAL - Certimate before 0.4.41 contains an improper certificate validation vulnerability in bizUploadNodeExecutor.Execute\(\) that disables TLS verification when Upload workflow nodes download certificates and private keys from… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159425)
+- **CVE-2026-159426** CVSS 9.1 CRITICAL - Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that allows network attackers to impersonate SSH targets because the internal/tools/ssh client uses ssh.InsecureIgnoreHostKey\(… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159426)
+- **CVE-2026-128953** CVSS 9.0 CRITICAL - Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory \('Path Traversal'\) vulnerability. An unauthenticated attacker with remote access could potentially e… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128953)
+- **CVE-2026-159580** CVSS 9.0 CRITICAL - Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators a… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159580)
 
 ## GitHub reviewed advisories (critical, plus high in watched ecosystems)
 
-- **GHSA-wm65-64rq-rh8r** HIGH - WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment (pip:wsgidav \(fixed 4.3.5\)) - [source](https://github.com/advisories/GHSA-wm65-64rq-rh8r)
+No matching advisories in the window.
 
 ## Node.js releases in window
 
-- **node 27.0.0-alpha.0.5.0** - Node.js 27.0.0-alpha.0.5.0 released - **watching: node.js** - [source](https://nodejs.org/en/blog/vulnerability)
+No Node.js release in the window.
 
 ## Tracked versions (upstream latest vs advisories.tsv)
 
@@ -79,10 +67,10 @@ Generated 2026-12-24 12:31 UTC by an automated job. Window: last 24 hours. Not a
 
 | Source | Status | Items | Note |
 |---|---|---|---|
-| CISA Known Exploited Vulnerabilities | OK | 4 | catalog 2026.12.23 |
-| NVD \(new CVEs\) | OK | 46 | 595 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 24 more only mention one \(apps, plugins, libraries\) and are not… |
-| GitHub Advisory Database | OK | 1 | critical in all ecosystems; high only for composer, go, npm, pip |
-| nodejs.org release index | OK | 1 | 893 versions in index |
+| CISA Known Exploited Vulnerabilities | OK | 0 | catalog 2026.12.23 |
+| NVD \(new CVEs\) | OK | 18 | 325 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 12 more only mention one \(apps, plugins, libraries\) and are not… |
+| GitHub Advisory Database | OK | 0 | critical in all ecosystems; high only for composer, go, npm, pip |
+| nodejs.org release index | OK | 0 | 893 versions in index |
 | go.dev downloads | OK | 0 | branches: 1.26, 1.27 |
 | php.net releases | OK | 0 | branches: 8.2, 8.3, 8.4, 8.5 |
 
