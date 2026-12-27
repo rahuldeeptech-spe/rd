@@ -1,6 +1,6 @@
-# Security report 2026-12-26
+# Security report 2026-12-27
 
-Generated 2026-12-26 11:42 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
+Generated 2026-12-27 11:50 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
 
 ## Needs attention (10)
 
@@ -21,21 +21,20 @@ No new entries in the window.
 
 ## Critical new CVEs and CVEs about watched products (NVD)
 
-- **CVE-2026-146900** CVSS 9.9 CRITICAL - In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the web transport \(HTTP/WebSocket\) message reassembly in the message engine allows remote unauthenticated att… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-146900)
-- **CVE-2026-103052** CVSS 9.8 CRITICAL - In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. \(CT-KIP is RSA's protocol for provisioning SecurID token… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-103052)
-- **CVE-2026-150062** CVSS 9.8 CRITICAL - Aviwest \(Haivision\) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-150062)
-- **CVE-2026-108172** CVSS 9.6 CRITICAL - Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Cons… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-108172)
-- **CVE-2026-160087** CVSS 9.4 CRITICAL - authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to i… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160087)
-- **CVE-2026-160090** CVSS 9.4 CRITICAL - OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule\(\) and editDeploymentRule\(\) that checks only group write permission, not per-computer deploy permission. Authen… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160090)
-- **CVE-2026-112890** CVSS 9.3 CRITICAL - InfoScale License Management Service \(LMS\) 9 before 9.2.0 allows OS command injection. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-112890)
-- **CVE-2026-160086** CVSS 9.3 CRITICAL - authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
-- **CVE-2026-160093** CVSS 9.3 CRITICAL - OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata\_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Pars… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160093)
-- **CVE-2026-160131** CVSS 9.3 CRITICAL - @​smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles\(\) that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments.… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160131)
-- **CVE-2026-110355** CVSS 9.2 CRITICAL - In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site\_active.pl endpoint passes request parameters directly into Imperia::SiteActive-&gt;process, where the TEMPLATE parameter can be used as an Imperia view templat… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-110355)
-- **CVE-2026-160088** CVSS 9.2 CRITICAL - Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile\(\) that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omi… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160088)
-- **CVE-2026-105084** CVSS 9.1 CRITICAL - translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-105084)
-- **CVE-2026-150061** CVSS 9.1 CRITICAL - Haivision \(Aviwest\) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstance… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-150061)
-- **CVE-2026-160082** CVSS 9.1 CRITICAL - jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS\(\) in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any pu… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160082)
+- **CVE-2026-160191** CVSS 9.8 CRITICAL - Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160191)
+- **CVE-2026-160190** CVSS 9.4 CRITICAL - Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160190)
+- **CVE-2026-156692** CVSS 9.3 CRITICAL - Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids of the comment loading request was inserted into the database… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156692)
+- **CVE-2026-160205** CVSS 9.3 CRITICAL - dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo\_gradio\_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec\(\). Attackers reaching… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160205)
+- **CVE-2026-160222** CVSS 9.3 CRITICAL - Kotori through 0.29.1 contains an eval injection vulnerability in get\_timedelta\(\) that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted val… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160222)
+- **CVE-2026-160227** CVSS 9.3 CRITICAL - PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword\(\) action of application/controllers/user.php. Unauthenticated attackers know… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160227)
+- **CVE-2026-160235** CVSS 9.3 CRITICAL - Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth\(\) in proxy.ts that fails open when getSupabaseEnvConfig\(\) returns null. Unauthenticated attackers can call protected /ycode/api/… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160235)
+- **CVE-2026-160414** CVSS 9.3 CRITICAL - OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authen… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160414)
+- **CVE-2026-160415** CVSS 9.3 CRITICAL - Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160415)
+- **CVE-2026-156691** CVSS 9.2 CRITICAL - Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156691)
+- **CVE-2023-54430** CVSS 9.1 CRITICAL - eventsource 1.0.0 before 3.0.0 contains an improper certificate validation vulnerability in the EventSource constructor that disables TLS verification when eventSourceInitDict omits rejectUnauthorized. Network-positione… - [source](https://nvd.nist.gov/vuln/detail/CVE-2023-54430)
+- **CVE-2026-160189** CVSS 9.1 CRITICAL - Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160189)
+- **CVE-2026-160212** CVSS 9.1 CRITICAL - MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in ServerSession that accepts any TLS certificate before authentication with SslMode=VerifyCA or VerifyFull. Network-positioned… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160212)
+- **CVE-2026-160417** CVSS 9.1 CRITICAL - xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature\(\) that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can com… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160417)
 
 ## GitHub reviewed advisories (critical, plus high in watched ecosystems)
 
@@ -65,7 +64,7 @@ No Node.js release in the window.
 | Source | Status | Items | Note |
 |---|---|---|---|
 | CISA Known Exploited Vulnerabilities | OK | 0 | catalog 2026.12.23 |
-| NVD \(new CVEs\) | OK | 15 | 194 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 9 more only mention one \(apps, plugins, libraries\) and are not l… |
+| NVD \(new CVEs\) | OK | 14 | 262 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 22 more only mention one \(apps, plugins, libraries\) and are not… |
 | GitHub Advisory Database | OK | 0 | critical in all ecosystems; high only for composer, go, npm, pip |
 | nodejs.org release index | OK | 0 | 893 versions in index |
 | go.dev downloads | OK | 0 | branches: 1.26, 1.27 |
