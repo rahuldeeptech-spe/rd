@@ -2,6 +2,58 @@
   "alerts": [
     {
       "alert": true,
+      "date": "2026-12-28",
+      "id": "CVE-2026-161175",
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "title": "python-arango-async is the official asynchronous Python driver for ArangoDB. From 0.0.1 until 1.2.4, StandardCollection._build_filter_conditions in arangoasync/collection.py inserts caller-controlled keys from the filters dictionary into AQL query text, allowing an application that accepts untrusted filter field names to alter the query used by find, update_match, replace_match, or delete_match. Depending on the invoked method and the database permissions of the application, the altered query can expose, modify, replace, or delete documents beyond the intended match. This issue is fixed in version 1.2.4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161175",
+      "watch": [
+        "python"
+      ]
+    },
+    {
+      "alert": true,
+      "date": "2026-12-28",
+      "id": "CVE-2026-161190",
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "title": "python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_filter_conditions() in arango/utils.py inserts caller-controlled filter field names into AQL query text rather than passing the names as bind parameters. Applications that pass untrusted dictionary keys to Collection.find(), Collection.update_match(), Collection.replace_match(), or Collection.delete_match() can have their intended query filters altered. Depending on the operation, this can expose, modify, replace, or delete documents outside the intended match. This issue is fixed in version 8.3.4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161190",
+      "watch": [
+        "python"
+      ]
+    },
+    {
+      "alert": true,
+      "date": "2026-12-28",
+      "id": "CVE-2026-161185",
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "title": "Nginx UI is a web user interface for the Nginx web server. Prior to 2.9.0, the TestHealthCheck endpoint at POST /api/site_navigation/test_health_check/:id does not enforce the secure-session check used by other privileged health-check routes. An authenticated interactive session that has not completed the required step-up check can initiate a server-side health-check request. The proxy also fails to enforce the original caller's authorization before forwarding the request. Authorized private-network health checks and response-content matching are intended functionality. This issue is fixed in version 2.9.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161185",
+      "watch": [
+        "nginx"
+      ]
+    },
+    {
+      "alert": true,
+      "date": "2026-12-28",
+      "id": "CVE-2026-161188",
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "title": "Nginx UI is a web user interface for the Nginx web server. From 2.5.3 until 3.0.0, the authenticated /api/debug router exposes an in-memory store of audited requests and responses to callers including read-only api:read service tokens, while the audit sanitizer redacts only login and second-factor bodies. Credentials submitted through other administrative routes can remain in that trace store, allowing a token holder to obtain secrets submitted while the token was valid that may enable account or provider compromise. The same incomplete sanitization can separately retain sensitive values in the configured audit log sink, but the advisory does not establish that the read-only token can access that sink. This issue is fixed in version 3.0.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161188",
+      "watch": [
+        "nginx"
+      ]
+    },
+    {
+      "alert": true,
       "date": "",
       "id": "go 1.26",
       "source": "rules",
@@ -112,110 +164,356 @@
     }
   ],
   "complete": true,
-  "generated_at": "2026-12-28T14:22:52Z",
+  "generated_at": "2026-12-29T13:35:04Z",
   "items": {
-    "ghsa": [],
+    "ghsa": [
+      {
+        "alert": false,
+        "cve": "CVE-2026-161211",
+        "date": "2026-12-28",
+        "id": "GHSA-h42g-x9f9-rgvr",
+        "packages": [
+          "maven:nu.validator:validator",
+          "npm:vnu-jar (fixed 26.12.22)"
+        ],
+        "severity": "CRITICAL",
+        "source": "ghsa",
+        "title": "Validator has remote code execution in the checker service through request-supplied schemas",
+        "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "cve": "CVE-2026-161176",
+        "date": "2026-12-28",
+        "id": "GHSA-3rhv-q43w-vpjg",
+        "packages": [
+          "npm:tapflow (fixed 0.33.0)",
+          "npm:@tapflowio/relay (fixed 0.33.0)"
+        ],
+        "severity": "HIGH",
+        "source": "ghsa",
+        "title": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+        "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "cve": "CVE-2026-161183",
+        "date": "2026-12-28",
+        "id": "GHSA-9q7f-p82q-6r7x",
+        "packages": [
+          "npm:@tapflowio/relay (fixed 0.27.1)",
+          "npm:tapflow (fixed 0.27.1)"
+        ],
+        "severity": "HIGH",
+        "source": "ghsa",
+        "title": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+        "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "cve": "CVE-2026-159117",
+        "date": "2026-12-28",
+        "id": "GHSA-9qhm-wq3j-j774",
+        "packages": [
+          "npm:node-forge (fixed 1.5.0)"
+        ],
+        "severity": "HIGH",
+        "source": "ghsa",
+        "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+        "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "cve": "CVE-2026-161167",
+        "date": "2026-12-28",
+        "id": "GHSA-jpf2-wjmq-x6cf",
+        "packages": [
+          "composer:mantisbt/mantisbt (fixed 2.29.0)"
+        ],
+        "severity": "HIGH",
+        "source": "ghsa",
+        "title": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+        "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "cve": "CVE-2026-161164",
+        "date": "2026-12-28",
+        "id": "GHSA-q5xr-2c22-5qfr",
+        "packages": [
+          "npm:node-forge (fixed 1.4.6)"
+        ],
+        "severity": "HIGH",
+        "source": "ghsa",
+        "title": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+        "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "cve": "CVE-2026-161175",
+        "date": "2026-12-28",
+        "id": "GHSA-x376-cmxx-85c7",
+        "packages": [
+          "pip:python-arango-async (fixed 1.2.4)"
+        ],
+        "severity": "HIGH",
+        "source": "ghsa",
+        "title": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+        "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+        "watch": []
+      }
+    ],
     "go": [],
-    "kev": [],
+    "kev": [
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "detail": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "due": "2026-12-31",
+        "id": "CVE-2026-139968",
+        "ransomware": false,
+        "source": "kev",
+        "title": "Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "detail": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+        "due": "2026-12-31",
+        "id": "CVE-2026-152654",
+        "ransomware": false,
+        "source": "kev",
+        "title": "SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "detail": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+        "due": "2026-12-31",
+        "id": "CVE-2026-155261",
+        "ransomware": false,
+        "source": "kev",
+        "title": "Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+        "watch": []
+      }
+    ],
     "node": [],
     "nvd": [
       {
+        "alert": true,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161175",
+        "score": 8.8,
+        "severity": "HIGH",
+        "source": "nvd",
+        "title": "python-arango-async is the official asynchronous Python driver for ArangoDB. From 0.0.1 until 1.2.4, StandardCollection._build_filter_conditions in arangoasync/collection.py inserts caller-controlled keys from the filters dictionary into AQL query text, allowing an application that accepts untrusted filter field names to alter the query used by find, update_match, replace_match, or delete_match. Depending on the invoked method and the database permissions of the application, the altered query can expose, modify, replace, or delete documents beyond the intended match. This issue is fixed in version 1.2.4.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161175",
+        "watch": [
+          "python"
+        ]
+      },
+      {
+        "alert": true,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161190",
+        "score": 8.8,
+        "severity": "HIGH",
+        "source": "nvd",
+        "title": "python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_filter_conditions() in arango/utils.py inserts caller-controlled filter field names into AQL query text rather than passing the names as bind parameters. Applications that pass untrusted dictionary keys to Collection.find(), Collection.update_match(), Collection.replace_match(), or Collection.delete_match() can have their intended query filters altered. Depending on the operation, this can expose, modify, replace, or delete documents outside the intended match. This issue is fixed in version 8.3.4.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161190",
+        "watch": [
+          "python"
+        ]
+      },
+      {
+        "alert": true,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161185",
+        "score": 7.7,
+        "severity": "HIGH",
+        "source": "nvd",
+        "title": "Nginx UI is a web user interface for the Nginx web server. Prior to 2.9.0, the TestHealthCheck endpoint at POST /api/site_navigation/test_health_check/:id does not enforce the secure-session check used by other privileged health-check routes. An authenticated interactive session that has not completed the required step-up check can initiate a server-side health-check request. The proxy also fails to enforce the original caller's authorization before forwarding the request. Authorized private-network health checks and response-content matching are intended functionality. This issue is fixed in version 2.9.0.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161185",
+        "watch": [
+          "nginx"
+        ]
+      },
+      {
+        "alert": true,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161188",
+        "score": 7.5,
+        "severity": "HIGH",
+        "source": "nvd",
+        "title": "Nginx UI is a web user interface for the Nginx web server. From 2.5.3 until 3.0.0, the authenticated /api/debug router exposes an in-memory store of audited requests and responses to callers including read-only api:read service tokens, while the audit sanitizer redacts only login and second-factor bodies. Credentials submitted through other administrative routes can remain in that trace store, allowing a token holder to obtain secrets submitted while the token was valid that may enable account or provider compromise. The same incomplete sanitization can separately retain sensitive values in the configured audit log sink, but the advisory does not establish that the read-only token can access that sink. This issue is fixed in version 3.0.0.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161188",
+        "watch": [
+          "nginx"
+        ]
+      },
+      {
         "alert": false,
-        "date": "2026-12-27",
-        "id": "CVE-2026-160317",
+        "date": "2026-12-28",
+        "id": "CVE-2026-145722",
         "score": 10.0,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+        "title": "Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160603",
-        "score": 10.0,
+        "id": "CVE-2026-160913",
+        "score": 9.9,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603",
+        "title": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' backups and, as a Maintainer, delete other users' repositories or arbitrary files on the server via a symbolic link stored in the user's own backup repository and a crafted path in the restore, download, history and delete endpoints",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160913",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160651",
-        "score": 10.0,
+        "id": "CVE-2026-161178",
+        "score": 9.9,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+        "title": "Arkeep is a self-hosted backup management tool for multiple servers built on Restic and Rclone. Prior to 0.6.0, an authenticated user with the non-admin user role can execute arbitrary shell commands on any agent host by placing a restic command-line flag in a backup policy's sources list. The agent passed source paths to restic in buildBackupArgs in agent/internal/restic/wrapper.go without an end-of-options delimiter, so an entry such as --password-command was parsed by restic as a flag and its value was run through a shell, bypassing the restriction that only admins may configure pre/post-backup hooks. Both the server and every agent must be upgraded. This issue is fixed in version 0.6.0.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161178",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-138599",
+        "id": "CVE-2026-161180",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161180",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161262",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization. An authenticated user can use AQL-capable routes under that prefix to read, modify, or delete data in databases and collections outside the user's granted permissions. ArangoDB also identifies affected releases in the end-of-life 3.10 and 3.11 lines without specifying exact version ranges. Version 3.12.10 fixes the 3.12 release line; the affected 3.10 and 3.11 releases will not receive fixes.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161262",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161268",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161268",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161273",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161273",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161281",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal. Any authenticated user with write access to one database can run a task with the arangod process's filesystem and outbound-network privileges, allowing host file access and server compromise. This issue is fixed in version 3.12.11.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161281",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-161211",
         "score": 9.8,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
+        "title": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account\u2019s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160691",
-        "score": 9.5,
+        "id": "CVE-2026-161269",
+        "score": 9.8,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160691",
+        "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.8 until 3.12.11, ES256 JWT folder mode trusts the token's algorithm header and can use an EC public-key PEM as an HS256 HMAC key. The affected implementation is also present on the development and 4.0 branches, while 3.12.7.2 and earlier do not support this path. A remote unauthenticated attacker who knows the public key can create a token accepted as a superuser or existing user, bypassing authentication and gaining database-wide privileges. This issue is fixed in version 3.12.11.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161269",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-156984",
+        "score": 9.6,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s.\u00a0The logs profile shows the server\u2019s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156984",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-149663",
+        "id": "CVE-2026-160829",
         "score": 9.4,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in Lua format and loads them with the loadfile() function without escaping their contents, so any data written into a session file is executed as code. In addition, the session folders can be renamed and replaced by local, unprivileged users. An attacker with a regular (non-admin) service account can replace a session folder and inject a command into a session file. The injected command is executed with root privileges when a logged-in user or an administrator reloads the web panel, which allows the attacker to run arbitrary commands as root on the system.\n\n\nThis issue was fixed in version 8.2.7.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149663",
+        "title": "LuCI luci-app-firewall through 25.12.7 contains a stored cross-site scripting vulnerability in rule_src_txt() that places unescaped DHCP host names into a data-tooltip attribute rendered as HTML. Adjacent network attackers can set a malicious DHCP client host name on a device matched by a source MAC rule to run script in administrators' LuCI sessions viewing Traffic Rules or Port Forwards.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160829",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-28",
-        "id": "CVE-2026-160639",
+        "date": "2026-12-29",
+        "id": "CVE-2026-161556",
         "score": 9.4,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160639",
+        "title": "Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files. Attackers can post a comment with an HTML code block whose script runs in the CodeBlockIframe preview when a victim opens the issue, stealing the plaintext personal access token from config.json to take over the account and run the victim's agents.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160690",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve mod and loader updates.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160690",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-28",
-        "id": "CVE-2026-157206",
+        "id": "CVE-2026-140889",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection.\n\nThis issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157206",
+        "title": "In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are vulnerable to stored cross-site scripting (XSS).",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140889",
         "watch": []
       },
       {
@@ -242,57 +540,24 @@
       },
       {
         "alert": false,
-        "date": "2026-12-27",
-        "id": "CVE-2026-160320",
+        "date": "2026-12-28",
+        "id": "CVE-2026-160357",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub_140001754 in the library JYWinRing0.sys of the component Kernel-Mode Driver. Executing a manipulation of the argument PhysicalAddress/AlignNumer/AlignSize can lead to improper access controls. It is possible to launch the attack on the local host. The vendor announced early, that they \"aim to complete remediation and publish the fixed version by November 18, 2026.\"",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160320",
+        "title": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160357",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160487",
+        "id": "CVE-2026-160777",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. TRENDnet confirmed that the TEW-632BRP has been EOL since 2012 and that there is no way for them to check whether the vulnerability exists or any method for them to patch it, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160487",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-28",
-        "id": "CVE-2026-160657",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute an arbitrary program as the service user.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-28",
-        "id": "CVE-2026-160675",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can register as root through a self-registration flow issuing server-signed tokens, then call PUT /magic/system/auth/change-password to take over the real root account.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-28",
-        "id": "CVE-2026-160697",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160697",
+        "title": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
         "watch": []
       },
       {
@@ -309,45 +574,322 @@
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160694",
-        "score": 9.1,
+        "id": "CVE-2026-160872",
+        "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsigned SAMLResponse in front of it with a percent-encoded parameter name or a second '?' in the query string. The signature check passes on the genuine message and the forged one is processed, which allows authentication as any user at a service provider whose assertion consumer service accepts GET requests, as in the project's sample application. The ASP.NET Core (MvcCore) and .NET Framework (Mvc) packages are affected.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160694",
+        "title": "Little Backup Box through 1.0.0 contains an OS command injection vulnerability in exec_command() in scripts/cmd.php that allows unauthenticated attackers to run commands via PARAM2. Attackers can inject $() or backtick substitution that survives quoting inside sh -c, executing commands as root through www-data's passwordless sudo.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160872",
         "watch": []
       },
       {
         "alert": false,
         "date": "2026-12-28",
-        "id": "CVE-2026-160692",
+        "id": "CVE-2026-160873",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "PCLink before 5.2.1 contains a missing authentication vulnerability in the /ui/pairing routes that allows unauthenticated attackers to approve their own pairing requests. Attackers who can reach the PCLink port can obtain a valid API key and abuse default macros permission with command-type macro steps to execute shell commands on the host.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160873",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160887",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skipping resource binding checks on cache hits. Attackers holding a password, PIN, or email-whitelist session for any resource can reuse it within 5 seconds to access another organization's protected resource.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160887",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160938",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances using OpenID Connect Authenticator to authenticate users are affected.\n\n\n\nThe authenticator can accept an ID token received in the authentication response without verifying its signature. An unauthenticated attacker can use this to log in as any user, including administrators, and then execute arbitrary code on the server.\n\n\n\nThe vulnerability has been patched in OpenID Connect 2.26.0. Version 2.25.3 only contains a partial fix. There is no known workaround other than upgrading.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160938",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160954",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valueForSessionKey: to read or modify the SOGo database and authenticate as existing users.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160967",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that allows remote attackers to execute arbitrary PHP code. The installer remains reachable after installation and writes the tl_loginpassword value unescaped into the DB_PASS definition in config_db.inc.php, which is included on every page. Attackers can point the installer at a database server they control and supply a password containing a single quote to inject PHP code. This is an incomplete fix of CVE-2018-7466.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160967",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161347",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161356",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161469",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the system API to retrieve user sensitive data, such as usernames and plain text passwords.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161469",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161567",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda whitelist sandbox because the io.file.execute and execute-file slots do not require pinned grants. Unauthenticated attackers can call sandbox endpoints granting un-pinned io.file.execute to run any server Hyperlambda file with full trust, exfiltrating the JWT secret to forge root tokens.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161567",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161571",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username can submit a chosen code's hash to /api/users/modifypassword, then the code itself, to reset any account password including administrators.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161571",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-113588",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "REDCap enables Authentication Bypass in the super-user privilege check. An undefined SUPER_USER constant is treated as if the user were a super user and application grants full super-user privileges. Because SUPER_USER is only defined during normal authentication and the authentication routine returns early when NOAUTH is defined, any project context bootstrapped via the no-auth/survey path never defines SUPER_USER, so the check fails open. An unauthenticated remote attacker who can reach a NOAUTH-bootstrapped context is treated as an administrator and granted effectively administrator-level rights, including project design, user rights management, data export, record deletion, API import/export and data access group management.\n\n\nThis issue was fixed in version\u00a017.5.1.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113588",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-133670",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Windu CMS generates security-sensitive values using a predictable pseudo-random number generator. The generation function seeds PHP's rand() generator with the current time in whole seconds, so an unauthenticated remote attacker who knows the approximate time a value was generated can reproduce it by testing a small window of candidate seeds. This lets the attacker predict password reset tokens and take over accounts, including the administrator account, and hijack live sessions\n\n\nThis issue was fixed in version 5.0.12.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133670",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-160619",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-160620",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160620",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160778",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160778",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160850",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious XML-RPC servers to inject code via unescaped method signature types. Attackers can return system.methodSignature type strings containing the */ sequence to close generated doc comments, executing PHP in the client when return_source wrapper code is loaded.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160850",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160861",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Baihu Panel 1.1.17 before 1.8.2 contains a missing authentication vulnerability in TravelProxyMiddleware that allows unauthenticated attackers to proxy requests to child nodes with stored admin tokens. Attackers can set the active_interconnect_node_id cookie to a known child node ID to act as administrator, managing and running its scripts and tasks.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160861",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161355",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161355",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161543",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "cbitstruct before 1.2.2 contains an out-of-bounds read and write vulnerability in the unpack_from(), pack_into() and byteswap() bounds checks in _cbitstruct.c, triggered by large or negative bit offsets that are not properly validated. Attackers who control the bit offset passed by an application can trigger integer overflow or bypass offset checks to read memory, overwrite adjacent memory, or crash Python.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161543",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160826",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "WonderCMS before 3.7.2 contains an improper restriction of excessive authentication attempts vulnerability in loginAction() in index.php that lacks throttling, delay, or lockout. Unauthenticated remote attackers can brute-force the single admin password at server response speed to gain administrative access when passwords are weak or reused.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160826",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160890",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "dumbproxy before 1.52.5 contains an improper certificate validation vulnerability in TLSFactoryFromURL() that skips server certificate verification when upstream URLs combine utls-fp with sni or peername. Man-in-the-middle attackers can impersonate the upstream proxy because VerifyConnection is not copied into the uTLS configuration, allowing them to read and modify proxied traffic.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160890",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160891",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "RouteDNS before 1.0.6 contains an improper certificate hostname verification vulnerability in NewDTLSClient() in dtlsclient.go that sets the DTLS ServerName only when a bootstrap address is configured. Man-in-the-middle attackers holding any trusted CA-signed certificate can impersonate DNS-over-DTLS resolvers lacking bootstrap-address to read DNS queries and forge responses.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160891",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-160897",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Authorizer 2.0.0-rc.1 before 2.5.4 contains an MFA bypass vulnerability that lets attackers obtain challenge sessions from ResendOTP by supplying only an e-mail or phone number. Attackers who can read a victim's e-mail or SMS can submit the code to VerifyOTP for full access tokens, bypassing TOTP, passkeys, and lock_mfa.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160897",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-28",
+        "id": "CVE-2026-140888",
         "score": 9.0,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account takeover.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160692",
+        "title": "Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including of administrators, under specific conditions.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140888",
         "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-161548",
+        "score": 9.0,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker-compose.yml that sets the PostgreSQL password to redcell unless POSTGRES_PASSWORD is overridden. Code in a host-networked tool container can log in to the database, replace the admin password_hash, create a code session mounting / at /src, and use the host Docker socket to run a privileged container as root.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161548",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2026-12-29",
+        "id": "CVE-2026-134930",
+        "score": 2.3,
+        "severity": "LOW",
+        "source": "nvd",
+        "title": "Null pointer dereference vulnerability in the Brotli-compressed HTTP response handling of the QNetworkAccessManager",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134930",
+        "watch": [
+          "brotli"
+        ]
       }
     ],
     "php": []
   },
   "sources": [
     {
-      "count": 0,
+      "count": 3,
       "label": "CISA Known Exploited Vulnerabilities",
       "name": "kev",
-      "note": "catalog 2026.12.23",
+      "note": "catalog 2026.12.28",
       "ok": true
     },
     {
-      "count": 19,
+      "count": 50,
       "label": "NVD (new CVEs)",
       "name": "nvd",
-      "note": "388 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 12 more only mention one (apps, plugins, libraries) and are not listed",
+      "note": "711 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 17 more only mention one (apps, plugins, libraries) and are not listed",
       "ok": true
     },
     {
-      "count": 0,
+      "count": 7,
       "label": "GitHub Advisory Database",
       "name": "ghsa",
       "note": "critical in all ecosystems; high only for composer, go, npm, pip",

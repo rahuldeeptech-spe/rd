@@ -7,9 +7,13 @@
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #8884;padding:.4rem;text-align:left;vertical-align:top}
 @media(max-width:600px){td:nth-child(3){display:none}th:nth-child(3){display:none}}</style></head>
 <body><h1>Security report</h1>
-<p>Generated 2026-12-28T14:22:52Z. <a href="feed.xml">Atom feed</a> · <a href="https://github.com/rahuldeeptech-spe/rd">Source and checker (patchcheck)</a>.
+<p>Generated 2026-12-29T13:35:04Z. <a href="feed.xml">Atom feed</a> · <a href="https://github.com/rahuldeeptech-spe/rd">Source and checker (patchcheck)</a>.
 Check your own server: <code>curl -fsSLO https://github.com/rahuldeeptech-spe/rd/releases/latest/download/install.sh &amp;&amp; bash install.sh</code></p>
 <table><thead><tr><th>ID</th><th>Severity</th><th>Date</th><th>What</th></tr></thead><tbody>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161175">CVE-2026-161175</a></td><td>HIGH</td><td>2026-12-28</td><td>python-arango-async is the official asynchronous Python driver for ArangoDB. From 0.0.1 until 1.2.4, StandardCollection._build_filter_conditions in arangoasync/collection.py inserts caller-controlled keys from the filte…</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161190">CVE-2026-161190</a></td><td>HIGH</td><td>2026-12-28</td><td>python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_filter_conditions() in arango/utils.py inserts caller-controlled filter field names into AQL query text rather than passing the nam…</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161185">CVE-2026-161185</a></td><td>HIGH</td><td>2026-12-28</td><td>Nginx UI is a web user interface for the Nginx web server. Prior to 2.9.0, the TestHealthCheck endpoint at POST /api/site_navigation/test_health_check/:id does not enforce the secure-session check used by other privileg…</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161188">CVE-2026-161188</a></td><td>HIGH</td><td>2026-12-28</td><td>Nginx UI is a web user interface for the Nginx web server. From 2.5.3 until 3.0.0, the authenticated /api/debug router exposes an in-memory store of audited requests and responses to callers including read-only api:read…</td></tr>
 <tr><td>go 1.26</td><td></td><td></td><td>REVIEW: upstream go 1.26 is 1.26.12, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules.</td></tr>
 <tr><td>go 1.27</td><td></td><td></td><td>REVIEW: upstream go 1.27 is 1.27.5, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules.</td></tr>
 <tr><td>node 22</td><td></td><td></td><td>REVIEW: upstream node 22 is 22.24.0, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules.</td></tr>
