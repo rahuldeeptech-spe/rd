@@ -1,10 +1,12 @@
-# Security report 2026-12-31
+# Security report 2027-01-01
 
-Generated 2026-12-31 13:10 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
+Generated 2027-01-01 13:41 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
 
-## Needs attention (11)
+## Needs attention (13)
 
-- **CVE-2026-162591** CVSS 8.7 HIGH - python-textile \(textile\) before version 4.0.7 contains a regular expression denial of service vulnerability in the noteRef\(\) function where an unbounded language attribute pattern causes catastrophic backtracking when p… - **watching: python** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162591)
+- **CVE-2026-163632** CVSS 8.3 HIGH - nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx\_stream\_upsync\_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attackers controlling the… - **watching: nginx** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163632)
+- **CVE-2026-163755** CVSS 8.2 HIGH - php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain\(\) that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers cont… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163755)
+- **CVE-2026-161911** UNSCORED - PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths. PHP::Serialization::XS converts the output of PHP's serialize\(\) into Perl data structures, using XS for u… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-161911)
 - **go 1.26** - REVIEW: upstream go 1.26 is 1.26.12, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules. - **watching: go**
 - **go 1.27** - REVIEW: upstream go 1.27 is 1.27.5, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules. - **watching: go**
 - **node 22** - REVIEW: upstream node 22 is 22.24.0, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
@@ -18,57 +20,29 @@ Generated 2026-12-31 13:10 UTC by an automated job. Window: last 24 hours. Not a
 
 ## Actively exploited (CISA KEV, added in window)
 
-- **CVE-2026-107101** - Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-107101)
-- **CVE-2026-107105** - Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-107105)
-- **CVE-2026-13403** - Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)
-- **CVE-2026-149566** - Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)
-- **CVE-2026-160616** - PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160616)
-- **CVE-2026-160618** - PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160618)
-- **CVE-2026-160619** - PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160619)
-- **CVE-2026-94182** - PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-94182)
+- **CVE-2026-160777** - Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)
 
 ## Critical new CVEs and CVEs about watched products (NVD)
 
-- **CVE-2026-162591** CVSS 8.7 HIGH - python-textile \(textile\) before version 4.0.7 contains a regular expression denial of service vulnerability in the noteRef\(\) function where an unbounded language attribute pattern causes catastrophic backtracking when p… - **watching: python** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162591)
-- **CVE-2026-128801** CVSS 10.0 CRITICAL - OS Command Injection in the Tools API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128801)
-- **CVE-2026-128802** CVSS 10.0 CRITICAL - OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128802)
-- **CVE-2026-128803** CVSS 10.0 CRITICAL - OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128803)
-- **CVE-2026-128804** CVSS 10.0 CRITICAL - OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128804)
-- **CVE-2026-128805** CVSS 10.0 CRITICAL - OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128805)
-- **CVE-2026-128806** CVSS 10.0 CRITICAL - OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128806)
-- **CVE-2026-128807** CVSS 10.0 CRITICAL - OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128807)
-- **CVE-2026-128808** CVSS 10.0 CRITICAL - OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128808)
-- **CVE-2026-128809** CVSS 10.0 CRITICAL - OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128809)
-- **CVE-2026-128810** CVSS 10.0 CRITICAL - OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128810)
-- **CVE-2026-128811** CVSS 10.0 CRITICAL - OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128811)
-- **CVE-2026-128812** CVSS 10.0 CRITICAL - OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128812)
-- **CVE-2026-128813** CVSS 10.0 CRITICAL - OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128813)
-- **CVE-2026-128814** CVSS 10.0 CRITICAL - OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128814)
-- **CVE-2026-128815** CVSS 10.0 CRITICAL - OS Command Injection in the TestLine function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128815)
-- **CVE-2026-128816** CVSS 10.0 CRITICAL - OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-128816)
-- **CVE-2026-159730** CVSS 9.8 CRITICAL - Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159730)
-- **CVE-2026-159755** CVSS 9.8 CRITICAL - Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-159755)
-- **CVE-2026-160019** CVSS 9.8 CRITICAL - Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160019)
-- **CVE-2026-162631** CVSS 9.8 CRITICAL - eProsima Fast DDS is a C++ implementation of the DDS \(Data Distribution Service\) standard of the OMG \(Object Management Group\). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated sender can include a ma… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162631)
-- **CVE-2026-162920** CVSS 9.8 CRITICAL - Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking dvisvgm… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162920)
-- **CVE-2026-160460** CVSS 9.4 CRITICAL - An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a speciall… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160460)
-- **CVE-2026-162910** CVSS 9.4 CRITICAL - MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162910)
-- **CVE-2022-51038** CVSS 9.3 CRITICAL - Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens wit… - [source](https://nvd.nist.gov/vuln/detail/CVE-2022-51038)
-- ...and 32 more (see the source).
+- **CVE-2026-163632** CVSS 8.3 HIGH - nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx\_stream\_upsync\_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attackers controlling the… - **watching: nginx** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163632)
+- **CVE-2026-163755** CVSS 8.2 HIGH - php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain\(\) that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers cont… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163755)
+- **CVE-2026-161911** UNSCORED - PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths. PHP::Serialization::XS converts the output of PHP's serialize\(\) into Perl data structures, using XS for u… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-161911)
+- **CVE-2026-156884** CVSS 9.8 CRITICAL - Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencin… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156884)
+- **CVE-2026-163672** CVSS 9.8 CRITICAL - Improper neutralization of special elements used in an SQL command \('SQL injection'\) vulnerability in eanygo SadernT. This issue affects SadernT: 4.2.27.25 and earlier. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163672)
+- **CVE-2026-149358** CVSS 9.3 CRITICAL - CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthentica… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)
+- **CVE-2026-162960** CVSS 9.3 CRITICAL - A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod\_form.so. The manipulation of the argument command/ping\_times/ping\_size leads t… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162960)
+- **CVE-2026-163604** CVSS 9.3 CRITICAL - In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds\(\) passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the elemen… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163604)
+- **CVE-2026-163630** CVSS 9.3 CRITICAL - imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt\_secret value. Attackers can sign HS256… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163630)
+- **CVE-2026-163684** CVSS 9.3 CRITICAL - AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc\(\) function that allows code inside a box to execute host commands via unsanitized git remote values. Attackers, including p… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163684)
+- **CVE-2026-163740** CVSS 9.3 CRITICAL - Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check\_user\_password\_ldap\(\) that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a l… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163740)
+- **CVE-2026-163741** CVSS 9.3 CRITICAL - OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword\(\) action. Attacke… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163741)
+- **CVE-2026-163768** CVSS 9.3 CRITICAL - WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset toke… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163768)
+- **CVE-2026-160909** CVSS 9.0 CRITICAL - Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not every form for uploads, imports and embed codes applied the… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160909)
+- **CVE-2026-163753** CVSS 4.8 MEDIUM - php-zip \(nelexa/zip\) before 4.2.0 contains an incorrect permission assignment vulnerability in ZipFile::extractTo\(\) that applies archive-stored Unix modes via chmod\(\) without clearing bits. Attackers can supply crafted… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163753)
 
 ## GitHub reviewed advisories (critical, plus high in watched ecosystems)
 
-- **GHSA-7r39-x8rp-x2hf** CRITICAL - debug: Remote debugger cookie is not checked for some kinds of clients (rubygems:debug \(fixed 1.11.2\)) - [source](https://github.com/advisories/GHSA-7r39-x8rp-x2hf)
-- **GHSA-cpqq-22v3-2wfm** CRITICAL - SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints \(CVE-2026-15978\) (pip:sglang \(fixed 1.0.0\)) - [source](https://github.com/advisories/GHSA-cpqq-22v3-2wfm)
-- **GHSA-rc5x-vh5v-473f** CRITICAL - AVideo has an incomplete fix for CVE-2026-45578: \`execAsync\(\)\` re-wrapping in \`sh -c "…"\` (composer:wwbn/avideo \(fixed 29.1.0\)) - [source](https://github.com/advisories/GHSA-rc5x-vh5v-473f)
-- **GHSA-wg5r-4h8f-3w25** CRITICAL - debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel (rubygems:debug \(fixed 1.11.2\)) - [source](https://github.com/advisories/GHSA-wg5r-4h8f-3w25)
-- **GHSA-25qv-j4h4-x525** HIGH - ws: DoS via event loop blocking when parsing WebSocket frames (npm:ws \(fixed 5.2.10\), npm:ws \(fixed 6.2.9\), npm:ws \(fixed 7.5.16\), npm:ws \(fixed 8.23.4\)) - [source](https://github.com/advisories/GHSA-25qv-j4h4-x525)
-- **GHSA-2xrw-5p2q-h55j** HIGH - js-yaml: Uncontrolled Resource Consumption (npm:js-yaml \(fixed 3.15.3\), npm:js-yaml \(fixed 4.3.3\)) - [source](https://github.com/advisories/GHSA-2xrw-5p2q-h55j)
-- **GHSA-8862-65x6-997w** HIGH - ws: DoS via unaborted decompression after payload limit exceeded (npm:ws \(fixed 5.2.10\), npm:ws \(fixed 6.2.9\), npm:ws \(fixed 7.5.16\), npm:ws \(fixed 8.23.4\)) - [source](https://github.com/advisories/GHSA-8862-65x6-997w)
-- **GHSA-g8jf-9mcc-x4f2** HIGH - kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections (go:github.com/basecamp/kamal-proxy \(fixed 0.10.2\), rubygems:kamal) - [source](https://github.com/advisories/GHSA-g8jf-9mcc-x4f2)
-- **GHSA-r8xv-p3w3-58q4** HIGH - SGLang: \`/server\_info\` discloses the configured API keys \(CVE-2026-15977\) (pip:sglang \(fixed 1.0.0\)) - [source](https://github.com/advisories/GHSA-r8xv-p3w3-58q4)
-- **GHSA-rx28-c24h-x234** HIGH - ws: Memory exhaustion DoS via retained backing buffers (npm:ws \(fixed 5.2.9\), npm:ws \(fixed 6.2.8\), npm:ws \(fixed 7.5.15\), npm:ws \(fixed 8.23.2\)) - [source](https://github.com/advisories/GHSA-rx28-c24h-x234)
-- **GHSA-w7p6-25gg-jppr** HIGH - ws: DoS via uncaught TypeError when parsing WebSocket frames (npm:ws \(fixed 5.2.9\), npm:ws \(fixed 6.2.8\), npm:ws \(fixed 7.5.15\), npm:ws \(fixed 8.23.2\)) - [source](https://github.com/advisories/GHSA-w7p6-25gg-jppr)
+No matching advisories in the window.
 
 ## Node.js releases in window
 
@@ -93,9 +67,9 @@ No Node.js release in the window.
 
 | Source | Status | Items | Note |
 |---|---|---|---|
-| CISA Known Exploited Vulnerabilities | OK | 8 | catalog 2026.12.30 |
-| NVD \(new CVEs\) | OK | 57 | 508 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 17 more only mention one \(apps, plugins, libraries\) and are not… |
-| GitHub Advisory Database | OK | 11 | critical in all ecosystems; high only for composer, go, npm, pip |
+| CISA Known Exploited Vulnerabilities | OK | 1 | catalog 2026.12.31 |
+| NVD \(new CVEs\) | OK | 15 | 335 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 16 more only mention one \(apps, plugins, libraries\) and are not… |
+| GitHub Advisory Database | OK | 0 | critical in all ecosystems; high only for composer, go, npm, pip |
 | nodejs.org release index | OK | 0 | 894 versions in index |
 | go.dev downloads | OK | 0 | branches: 1.26, 1.27 |
 | php.net releases | OK | 0 | branches: 8.2, 8.3, 8.4, 8.5 |
