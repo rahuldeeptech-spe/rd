@@ -2,45 +2,6 @@
   "alerts": [
     {
       "alert": true,
-      "date": "2026-12-31",
-      "id": "CVE-2026-163632",
-      "score": 8.3,
-      "severity": "HIGH",
-      "source": "nvd",
-      "title": "nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx_stream_upsync_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attackers controlling the registry or the network path can send crafted replies overflowing the 3-byte status, sockaddr, or 1024-byte buffers to crash nginx workers.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163632",
-      "watch": [
-        "nginx"
-      ]
-    },
-    {
-      "alert": true,
-      "date": "2027-01-01",
-      "id": "CVE-2026-163755",
-      "score": 8.2,
-      "severity": "HIGH",
-      "source": "nvd",
-      "title": "php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain() that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers controlling a host ending in a hyphen plus the victim domain can induce CookiePlugin requests to obtain session cookies for the victim domain.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163755",
-      "watch": [
-        "php"
-      ]
-    },
-    {
-      "alert": true,
-      "date": "2026-12-31",
-      "id": "CVE-2026-161911",
-      "score": null,
-      "severity": "UNSCORED",
-      "source": "nvd",
-      "title": "PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths.\n\nPHP::Serialization::XS converts the output of PHP's serialize() into Perl data structures, using XS for unserialize.\n\nThe bundled phpserialize parser gets the input without its size, and takes string and class name lengths from the input without checking them. A length larger than the input makes parsing continue in memory after it, and a truncated value such as \"i\" is read past its end. From version 0.07, the exception for a number that fails to parse quotes up to 16 bytes from that position. A negative length can crash the process.\n\nAn attacker who supplies the serialized text can crash the process and, where the exception text is returned to them, read process memory.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161911",
-      "watch": [
-        "php"
-      ]
-    },
-    {
-      "alert": true,
       "date": "",
       "id": "go 1.26",
       "source": "rules",
@@ -151,85 +112,33 @@
     }
   ],
   "complete": true,
-  "generated_at": "2027-01-01T13:41:58Z",
+  "generated_at": "2027-01-02T12:17:17Z",
   "items": {
     "ghsa": [],
     "go": [],
-    "kev": [
-      {
-        "alert": false,
-        "date": "2026-12-31",
-        "detail": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
-        "due": "2027-01-03",
-        "id": "CVE-2026-160777",
-        "ransomware": false,
-        "source": "kev",
-        "title": "Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-        "watch": []
-      }
-    ],
+    "kev": [],
     "node": [],
     "nvd": [
       {
-        "alert": true,
-        "date": "2026-12-31",
-        "id": "CVE-2026-163632",
-        "score": 8.3,
-        "severity": "HIGH",
-        "source": "nvd",
-        "title": "nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx_stream_upsync_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attackers controlling the registry or the network path can send crafted replies overflowing the 3-byte status, sockaddr, or 1024-byte buffers to crash nginx workers.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163632",
-        "watch": [
-          "nginx"
-        ]
-      },
-      {
-        "alert": true,
-        "date": "2027-01-01",
-        "id": "CVE-2026-163755",
-        "score": 8.2,
-        "severity": "HIGH",
-        "source": "nvd",
-        "title": "php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain() that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers controlling a host ending in a hyphen plus the victim domain can induce CookiePlugin requests to obtain session cookies for the victim domain.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163755",
-        "watch": [
-          "php"
-        ]
-      },
-      {
-        "alert": true,
-        "date": "2026-12-31",
-        "id": "CVE-2026-161911",
-        "score": null,
-        "severity": "UNSCORED",
-        "source": "nvd",
-        "title": "PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths.\n\nPHP::Serialization::XS converts the output of PHP's serialize() into Perl data structures, using XS for unserialize.\n\nThe bundled phpserialize parser gets the input without its size, and takes string and class name lengths from the input without checking them. A length larger than the input makes parsing continue in memory after it, and a truncated value such as \"i\" is read past its end. From version 0.07, the exception for a number that fails to parse quotes up to 16 bytes from that position. A negative length can crash the process.\n\nAn attacker who supplies the serialized text can crash the process and, where the exception text is returned to them, read process memory.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161911",
-        "watch": [
-          "php"
-        ]
-      },
-      {
         "alert": false,
         "date": "2027-01-01",
-        "id": "CVE-2026-156884",
-        "score": 9.8,
+        "id": "CVE-2026-160013",
+        "score": 9.9,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884",
+        "title": "Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013",
         "watch": []
       },
       {
         "alert": false,
-        "date": "2026-12-31",
-        "id": "CVE-2026-163672",
+        "date": "2027-01-01",
+        "id": "CVE-2026-156503",
         "score": 9.8,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT.\n\nThis issue affects SadernT: 4.2.27.25 and earlier.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163672",
+        "title": "The TranslatePress \u2013 Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers to extract the password reset link of any user, including administrators, with the plaintext reset key and login name, and use it to set a new password and take over the account. This affects sites on Apache servers with the default wp-config.php layout and at least one translation language configured.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
         "watch": []
       },
       {
@@ -245,121 +154,141 @@
       },
       {
         "alert": false,
-        "date": "2026-12-31",
-        "id": "CVE-2026-162960",
+        "date": "2027-01-01",
+        "id": "CVE-2026-163802",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-31",
-        "id": "CVE-2026-163604",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "In Craft CMS 5.12.8 and 6.0.0-beta.6,\u00a0RelationArgumentHandler::getIds()\u00a0passes the criteria of the\u00a0relatedToEntries,\u00a0relatedToAssets,\u00a0relatedToCategories,\u00a0relatedToTags\u00a0and\u00a0relatedToUsers\u00a0GraphQL arguments to the element type\u2019s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn\u2019t reject fields that the type they\u2019re selected on doesn\u2019t define, so their arguments aren\u2019t validated, nor are the arguments of the fields within them, but eager loading still passes them to these handlers and to eager-loading queries. A request to\u00a0/actions/graphql/api\u00a0can therefore call query methods such as\u00a0andWhere()\u00a0with raw SQL, or\u00a0attachBehaviors()\u00a0with arbitrary object configuration.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-31",
-        "id": "CVE-2026-163630",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete their images, even with REQUIRE_LOGIN enabled.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-31",
-        "id": "CVE-2026-163684",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc() function that allows code inside a box to execute host commands via unsanitized git remote values. Attackers, including prompt-injected coding agents, can send a git.fetch or git.push remote beginning with a dash to run commands on the host as the AgentBox user.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163684",
+        "title": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802",
         "watch": []
       },
       {
         "alert": false,
         "date": "2027-01-01",
-        "id": "CVE-2026-163740",
+        "id": "CVE-2026-163905",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740",
+        "title": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905",
         "watch": []
       },
       {
         "alert": false,
         "date": "2027-01-01",
-        "id": "CVE-2026-163741",
+        "id": "CVE-2026-163973",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741",
+        "title": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973",
         "watch": []
       },
       {
         "alert": false,
         "date": "2027-01-01",
-        "id": "CVE-2026-163768",
+        "id": "CVE-2026-163975",
         "score": 9.3,
         "severity": "CRITICAL",
         "source": "nvd",
-        "title": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, guess all values via /client/api/resetPassword, reset the password and TOTP secret, and read WireGuard private keys.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163768",
-        "watch": []
-      },
-      {
-        "alert": false,
-        "date": "2026-12-31",
-        "id": "CVE-2026-160909",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "source": "nvd",
-        "title": "Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not every form for uploads, imports and embed codes applied the rights of the member, the allowed file types and the quotas. The issue is fixed in version 6.2.1.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160909",
+        "title": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT, taking over or creating the account bound to that wallet.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975",
         "watch": []
       },
       {
         "alert": false,
         "date": "2027-01-01",
-        "id": "CVE-2026-163753",
-        "score": 4.8,
-        "severity": "MEDIUM",
+        "id": "CVE-2027-26730",
+        "score": 9.3,
+        "severity": "CRITICAL",
         "source": "nvd",
-        "title": "php-zip (nelexa/zip) before 4.2.0 contains an incorrect permission assignment vulnerability in ZipFile::extractTo() that applies archive-stored Unix modes via chmod() without clearing bits. Attackers can supply crafted archives to create setuid, setgid, or world-writable extracted files, letting local users run code as the extracting user or modify content.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163753",
-        "watch": [
-          "php"
-        ]
+        "title": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/self/cmdline, disclosing --api-auth and --gradio-auth credentials, or remove files.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2027-01-01",
+        "id": "CVE-2027-26756",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set ScriptDirectory to root, then read the Jellyfin database via /slider to steal administrator access tokens.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2027-01-01",
+        "id": "CVE-2027-26760",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the administrator account.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2027-01-01",
+        "id": "CVE-2026-163937",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticated attackers to bypass login rate limiting. Attackers can rotate X-Forwarded-For header values or send Basic credentials through socket.io handshakes to make unlimited password guesses against the configured account.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163937",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2027-01-01",
+        "id": "CVE-2027-26759",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator account or set login type to none, disabling authentication.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26759",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2027-01-01",
+        "id": "CVE-2026-163891",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers with a user's password to brute force verification codes. Attackers can send repeated requests to POST /user/verify without attempt limits, or authenticate via Git over HTTP using only credentials, to access accounts and repositories.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163891",
+        "watch": []
+      },
+      {
+        "alert": false,
+        "date": "2027-01-01",
+        "id": "CVE-2026-163962",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "source": "nvd",
+        "title": "TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question via POST /auth/check-reset-user and brute force answers via POST /auth/reset-password to reset passwords and take over accounts, including the administrator.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163962",
+        "watch": []
       }
     ],
     "php": []
   },
   "sources": [
     {
-      "count": 1,
+      "count": 0,
       "label": "CISA Known Exploited Vulnerabilities",
       "name": "kev",
       "note": "catalog 2026.12.31",
       "ok": true
     },
     {
-      "count": 15,
+      "count": 14,
       "label": "NVD (new CVEs)",
       "name": "nvd",
-      "note": "335 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 16 more only mention one (apps, plugins, libraries) and are not listed",
+      "note": "261 CVEs published in window; showing CRITICAL (9.0+) and CVEs about a watched product itself; 11 more only mention one (apps, plugins, libraries) and are not listed",
       "ok": true
     },
     {

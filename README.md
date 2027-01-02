@@ -1,12 +1,9 @@
-# Security report 2027-01-01
+# Security report 2027-01-02
 
-Generated 2027-01-01 13:41 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
+Generated 2027-01-02 12:17 UTC by an automated job. Window: last 24 hours. Not a substitute for the official vendor advisories.
 
-## Needs attention (13)
+## Needs attention (10)
 
-- **CVE-2026-163632** CVSS 8.3 HIGH - nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx\_stream\_upsync\_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attackers controlling the… - **watching: nginx** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163632)
-- **CVE-2026-163755** CVSS 8.2 HIGH - php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain\(\) that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers cont… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163755)
-- **CVE-2026-161911** UNSCORED - PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths. PHP::Serialization::XS converts the output of PHP's serialize\(\) into Perl data structures, using XS for u… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-161911)
 - **go 1.26** - REVIEW: upstream go 1.26 is 1.26.12, advisories.tsv is reviewed up to 1.26.10. Read the release notes for new security fixes and update the rules. - **watching: go**
 - **go 1.27** - REVIEW: upstream go 1.27 is 1.27.5, advisories.tsv is reviewed up to 1.27.3. Read the release notes for new security fixes and update the rules. - **watching: go**
 - **node 22** - REVIEW: upstream node 22 is 22.24.0, advisories.tsv is reviewed up to 22.23.4 and upstream marks it a security release. Read the release notes for new security fixes and update the rules. - **watching: node**
@@ -20,25 +17,24 @@ Generated 2027-01-01 13:41 UTC by an automated job. Window: last 24 hours. Not a
 
 ## Actively exploited (CISA KEV, added in window)
 
-- **CVE-2026-160777** - Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)
+No new entries in the window.
 
 ## Critical new CVEs and CVEs about watched products (NVD)
 
-- **CVE-2026-163632** CVSS 8.3 HIGH - nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx\_stream\_upsync\_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attackers controlling the… - **watching: nginx** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163632)
-- **CVE-2026-163755** CVSS 8.2 HIGH - php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain\(\) that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers cont… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163755)
-- **CVE-2026-161911** UNSCORED - PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths. PHP::Serialization::XS converts the output of PHP's serialize\(\) into Perl data structures, using XS for u… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-161911)
-- **CVE-2026-156884** CVSS 9.8 CRITICAL - Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencin… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156884)
-- **CVE-2026-163672** CVSS 9.8 CRITICAL - Improper neutralization of special elements used in an SQL command \('SQL injection'\) vulnerability in eanygo SadernT. This issue affects SadernT: 4.2.27.25 and earlier. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163672)
+- **CVE-2026-160013** CVSS 9.9 CRITICAL - Improper Control of Generation of Code \('Code Injection'\) vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3. - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160013)
+- **CVE-2026-156503** CVSS 9.8 CRITICAL - The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-156503)
 - **CVE-2026-149358** CVSS 9.3 CRITICAL - CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthentica… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)
-- **CVE-2026-162960** CVSS 9.3 CRITICAL - A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod\_form.so. The manipulation of the argument command/ping\_times/ping\_size leads t… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-162960)
-- **CVE-2026-163604** CVSS 9.3 CRITICAL - In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds\(\) passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the elemen… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163604)
-- **CVE-2026-163630** CVSS 9.3 CRITICAL - imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt\_secret value. Attackers can sign HS256… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163630)
-- **CVE-2026-163684** CVSS 9.3 CRITICAL - AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc\(\) function that allows code inside a box to execute host commands via unsanitized git remote values. Attackers, including p… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163684)
-- **CVE-2026-163740** CVSS 9.3 CRITICAL - Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check\_user\_password\_ldap\(\) that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a l… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163740)
-- **CVE-2026-163741** CVSS 9.3 CRITICAL - OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword\(\) action. Attacke… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163741)
-- **CVE-2026-163768** CVSS 9.3 CRITICAL - WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset toke… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163768)
-- **CVE-2026-160909** CVSS 9.0 CRITICAL - Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not every form for uploads, imports and embed codes applied the… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-160909)
-- **CVE-2026-163753** CVSS 4.8 MEDIUM - php-zip \(nelexa/zip\) before 4.2.0 contains an incorrect permission assignment vulnerability in ZipFile::extractTo\(\) that applies archive-stored Unix modes via chmod\(\) without clearing bits. Attackers can supply crafted… - **watching: php** - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163753)
+- **CVE-2026-163802** CVSS 9.3 CRITICAL - A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163802)
+- **CVE-2026-163905** CVSS 9.3 CRITICAL - NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @​nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163905)
+- **CVE-2026-163973** CVSS 9.3 CRITICAL - Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can reg… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163973)
+- **CVE-2026-163975** CVSS 9.3 CRITICAL - OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet\_login\(\) handler for POST /api/auth/wallet-login because verify\_wallet\_signature\(\) is a stub returning True. Unauthenticated attackers… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163975)
+- **CVE-2027-26730** CVSS 9.3 CRITICAL - Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get\_image and delete\_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attacke… - [source](https://nvd.nist.gov/vuln/detail/CVE-2027-26730)
+- **CVE-2027-26756** CVSS 9.3 CRITICAL - Jellyfin-MonWUI-Plugin \(JMSFusion\) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration… - [source](https://nvd.nist.gov/vuln/detail/CVE-2027-26756)
+- **CVE-2027-26760** CVSS 9.3 CRITICAL - drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attack… - [source](https://nvd.nist.gov/vuln/detail/CVE-2027-26760)
+- **CVE-2026-163937** CVSS 9.2 CRITICAL - Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticated attackers to bypass login rate limiting. Attackers can r… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163937)
+- **CVE-2027-26759** CVSS 9.2 CRITICAL - AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can se… - [source](https://nvd.nist.gov/vuln/detail/CVE-2027-26759)
+- **CVE-2026-163891** CVSS 9.1 CRITICAL - PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers with a user's password to brute force verification codes. Attackers can send repeated requests to POS… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163891)
+- **CVE-2026-163962** CVSS 9.1 CRITICAL - TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess sec… - [source](https://nvd.nist.gov/vuln/detail/CVE-2026-163962)
 
 ## GitHub reviewed advisories (critical, plus high in watched ecosystems)
 
@@ -67,8 +63,8 @@ No Node.js release in the window.
 
 | Source | Status | Items | Note |
 |---|---|---|---|
-| CISA Known Exploited Vulnerabilities | OK | 1 | catalog 2026.12.31 |
-| NVD \(new CVEs\) | OK | 15 | 335 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 16 more only mention one \(apps, plugins, libraries\) and are not… |
+| CISA Known Exploited Vulnerabilities | OK | 0 | catalog 2026.12.31 |
+| NVD \(new CVEs\) | OK | 14 | 261 CVEs published in window; showing CRITICAL \(9.0+\) and CVEs about a watched product itself; 11 more only mention one \(apps, plugins, libraries\) and are not… |
 | GitHub Advisory Database | OK | 0 | critical in all ecosystems; high only for composer, go, npm, pip |
 | nodejs.org release index | OK | 0 | 894 versions in index |
 | go.dev downloads | OK | 0 | branches: 1.26, 1.27 |
